@@ -1,0 +1,4958 @@
+[
+ {
+  "id": "n1005858556",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Ama Beach",
+   "en": "Ama Beach",
+   "el": "Ama Beach"
+  },
+  "access": "full",
+  "lat": 34.71294,
+  "lon": 33.14991,
+  "source_url": "https://www.openstreetmap.org/node/1005858556",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10126889341",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Leader Sandwich & Kumpir House",
+   "en": "Leader Sandwich & Kumpir House",
+   "el": "Leader Sandwich & Kumpir House"
+  },
+  "access": "full",
+  "lat": 35.24664,
+  "lon": 33.03139,
+  "source_url": "https://www.openstreetmap.org/node/10126889341",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10130392595",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Reyis'in Mutfağı",
+   "en": "Reyis'in Mutfağı",
+   "el": "Reyis'in Mutfağı"
+  },
+  "access": "full",
+  "lat": 35.24703,
+  "lon": 33.02479,
+  "source_url": "https://www.openstreetmap.org/node/10130392595",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10135418483",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Acropolis Hill",
+   "en": "Acropolis Hill",
+   "el": "Acropolis Hill"
+  },
+  "access": "full",
+  "lat": 34.97482,
+  "lon": 33.25006,
+  "source_url": "https://www.openstreetmap.org/node/10135418483",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10169489978",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Phuket",
+   "en": "Phuket",
+   "el": "Phuket"
+  },
+  "access": "full",
+  "lat": 34.76871,
+  "lon": 32.41089,
+  "source_url": "https://www.openstreetmap.org/node/10169489978",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10170703954",
+  "kind": "cafe",
+  "name": {
+   "tr": "Coffee brands",
+   "en": "Coffee brands",
+   "el": "Coffee brands"
+  },
+  "access": "full",
+  "lat": 34.76646,
+  "lon": 32.41039,
+  "source_url": "https://www.openstreetmap.org/node/10170703954",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10175872113",
+  "kind": "cafe",
+  "name": {
+   "tr": "Virus Cafe",
+   "en": "Virus Cafe",
+   "el": "Virus Cafe"
+  },
+  "access": "partial",
+  "lat": 34.77679,
+  "lon": 32.42859,
+  "source_url": "https://www.openstreetmap.org/node/10175872113",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10177874700",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Cinnabon",
+   "en": "Cinnabon",
+   "el": "Cinnabon"
+  },
+  "access": "full",
+  "lat": 34.76496,
+  "lon": 32.41352,
+  "source_url": "https://www.openstreetmap.org/node/10177874700",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10659640098",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Veranda",
+   "en": "Veranda",
+   "el": "Veranda"
+  },
+  "access": "partial",
+  "lat": 35.01978,
+  "lon": 34.05097,
+  "source_url": "https://www.openstreetmap.org/node/10659640098",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10659640099",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Bikini Beach Bar & Restaurant",
+   "en": "Bikini Beach Bar & Restaurant",
+   "el": "Bikini Beach Bar & Restaurant"
+  },
+  "access": "partial",
+  "lat": 35.01974,
+  "lon": 34.05118,
+  "source_url": "https://www.openstreetmap.org/node/10659640099",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10659666663",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Il Boccon Divino",
+   "en": "Il Boccon Divino",
+   "el": "Il Boccon Divino"
+  },
+  "access": "full",
+  "lat": 35.01499,
+  "lon": 34.05156,
+  "source_url": "https://www.openstreetmap.org/node/10659666663",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10702690799",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Corner Restaurant",
+   "en": "The Corner Restaurant",
+   "el": "The Corner Restaurant"
+  },
+  "access": "full",
+  "lat": 35.01586,
+  "lon": 34.05155,
+  "source_url": "https://www.openstreetmap.org/node/10702690799",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10705272675",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Pahit Ice Protaras",
+   "en": "Pahit Ice Protaras",
+   "el": "Pahit Ice Protaras"
+  },
+  "access": "full",
+  "lat": 35.01662,
+  "lon": 34.05052,
+  "source_url": "https://www.openstreetmap.org/node/10705272675",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10717022208",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Lartecono Davinci",
+   "en": "Lartecono Davinci",
+   "el": "Lartecono Davinci"
+  },
+  "access": "full",
+  "lat": 35.02025,
+  "lon": 34.05015,
+  "source_url": "https://www.openstreetmap.org/node/10717022208",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10836452505",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Ola Red",
+   "en": "Ola Red",
+   "el": "Ola Red"
+  },
+  "access": "partial",
+  "lat": 34.86752,
+  "lon": 32.35052,
+  "source_url": "https://www.openstreetmap.org/node/10836452505",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10836466205",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Spilies Tavern & Cocktail Bar",
+   "en": "Spilies Tavern & Cocktail Bar",
+   "el": "Spilies Tavern & Cocktail Bar"
+  },
+  "access": "partial",
+  "lat": 34.87012,
+  "lon": 32.35072,
+  "source_url": "https://www.openstreetmap.org/node/10836466205",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10850132343",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Nola",
+   "en": "Nola",
+   "el": "Nola"
+  },
+  "access": "partial",
+  "lat": 34.77877,
+  "lon": 32.41891,
+  "source_url": "https://www.openstreetmap.org/node/10850132343",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n10889926111",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Ada Pizza",
+   "en": "Ada Pizza",
+   "el": "Ada Pizza"
+  },
+  "access": "full",
+  "lat": 35.24597,
+  "lon": 33.03693,
+  "source_url": "https://www.openstreetmap.org/node/10889926111",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11063131956",
+  "kind": "cafe",
+  "name": {
+   "tr": "RAY Kitchen & Bar Germasogia",
+   "en": "RAY Kitchen & Bar Germasogia",
+   "el": "RAY Kitchen & Bar Germasogia"
+  },
+  "access": "full",
+  "lat": 34.69561,
+  "lon": 33.08714,
+  "source_url": "https://www.openstreetmap.org/node/11063131956",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11207375032",
+  "kind": "cafe",
+  "name": {
+   "tr": "My Cookie Dough",
+   "en": "My Cookie Dough",
+   "el": "My Cookie Dough"
+  },
+  "access": "partial",
+  "lat": 35.01698,
+  "lon": 34.04898,
+  "source_url": "https://www.openstreetmap.org/node/11207375032",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11209944839",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Lemongrass",
+   "en": "Lemongrass",
+   "el": "Lemongrass"
+  },
+  "access": "full",
+  "lat": 35.01524,
+  "lon": 34.05279,
+  "source_url": "https://www.openstreetmap.org/node/11209944839",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11215007791",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Corner Kiosk",
+   "en": "Corner Kiosk",
+   "el": "Corner Kiosk"
+  },
+  "access": "full",
+  "lat": 35.01708,
+  "lon": 34.0534,
+  "source_url": "https://www.openstreetmap.org/node/11215007791",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11215007794",
+  "kind": "bar",
+  "name": {
+   "tr": "Iliada Beach Bar",
+   "en": "Iliada Beach Bar",
+   "el": "Iliada Beach Bar"
+  },
+  "access": "full",
+  "lat": 35.01531,
+  "lon": 34.05447,
+  "source_url": "https://www.openstreetmap.org/node/11215007794",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11220913928",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "oh my gelato",
+   "en": "oh my gelato",
+   "el": "oh my gelato"
+  },
+  "access": "full",
+  "lat": 35.01352,
+  "lon": 34.05482,
+  "source_url": "https://www.openstreetmap.org/node/11220913928",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11252632178",
+  "kind": "cafe",
+  "name": {
+   "tr": "Campo de Fiori",
+   "en": "Campo de Fiori",
+   "el": "Campo de Fiori"
+  },
+  "access": "partial",
+  "lat": 34.77779,
+  "lon": 32.41988,
+  "source_url": "https://www.openstreetmap.org/node/11252632178",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11265117531",
+  "kind": "museum",
+  "name": {
+   "tr": "ΕΙΚΟΝΟΣΚΕΥΟΦΥΛΑΚΙΟ",
+   "en": "Ecclesiastical Treasury",
+   "el": "ΕΙΚΟΝΟΣΚΕΥΟΦΥΛΑΚΙΟ"
+  },
+  "access": "partial",
+  "lat": 34.84783,
+  "lon": 32.80862,
+  "source_url": "https://www.openstreetmap.org/node/11265117531",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11302046497",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Root Kantin",
+   "en": "Root Kantin",
+   "el": "Root Kantin"
+  },
+  "access": "full",
+  "lat": 35.24544,
+  "lon": 33.02437,
+  "source_url": "https://www.openstreetmap.org/node/11302046497",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1150914497",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa",
+   "el": "Costa"
+  },
+  "access": "full",
+  "lat": 35.13526,
+  "lon": 33.3541,
+  "source_url": "https://www.openstreetmap.org/node/1150914497",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11698357712",
+  "kind": "attraction",
+  "name": {
+   "tr": "Big chair",
+   "en": "Big chair",
+   "el": "Big chair"
+  },
+  "access": "partial",
+  "lat": 34.80778,
+  "lon": 32.39418,
+  "source_url": "https://www.openstreetmap.org/node/11698357712",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11734955604",
+  "kind": "cafe",
+  "name": {
+   "tr": "Segafredo",
+   "en": "Segafredo",
+   "el": "Segafredo"
+  },
+  "access": "full",
+  "lat": 34.86906,
+  "lon": 33.6106,
+  "source_url": "https://www.openstreetmap.org/node/11734955604",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n11901818146",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Street Food Rey",
+   "en": "Street Food Rey",
+   "el": "Street Food Rey"
+  },
+  "access": "full",
+  "lat": 34.65823,
+  "lon": 33.00133,
+  "source_url": "https://www.openstreetmap.org/node/11901818146",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n123211893",
+  "kind": "restaurant",
+  "name": {
+   "tr": "King's",
+   "en": "King's",
+   "el": "King's"
+  },
+  "access": "full",
+  "lat": 34.75563,
+  "lon": 32.40846,
+  "source_url": "https://www.openstreetmap.org/node/123211893",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n123212062",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Sail at Castle",
+   "en": "Sail at Castle",
+   "el": "Sail at Castle"
+  },
+  "access": "full",
+  "lat": 34.75545,
+  "lon": 32.40795,
+  "source_url": "https://www.openstreetmap.org/node/123212062",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n123212994",
+  "kind": "cafe",
+  "name": {
+   "tr": "Nautico",
+   "en": "Nautico",
+   "el": "Nautico"
+  },
+  "access": "full",
+  "lat": 34.75468,
+  "lon": 32.40719,
+  "source_url": "https://www.openstreetmap.org/node/123212994",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1242055521",
+  "kind": "hotel",
+  "name": {
+   "tr": "Pefkos hotel",
+   "en": "Pefkos hotel",
+   "el": "Pefkos hotel"
+  },
+  "access": "full",
+  "lat": 34.67446,
+  "lon": 33.02578,
+  "source_url": "https://www.openstreetmap.org/node/1242055521",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n12580364334",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Mr Woo Paphos",
+   "en": "Mr Woo Paphos",
+   "el": "Mr Woo Paphos"
+  },
+  "access": "full",
+  "lat": 34.78437,
+  "lon": 32.40599,
+  "source_url": "https://www.openstreetmap.org/node/12580364334",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n12592741999",
+  "kind": "cafe",
+  "name": {
+   "tr": "Mikel",
+   "en": "Mikel",
+   "el": "Mikel"
+  },
+  "access": "full",
+  "lat": 35.13535,
+  "lon": 33.35775,
+  "source_url": "https://www.openstreetmap.org/node/12592741999",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n12669752926",
+  "kind": "apartment",
+  "name": {
+   "tr": "Constantia Garden Apartments",
+   "en": "Constantia Garden Apartments",
+   "el": "Constantia Garden Apartments"
+  },
+  "access": "partial",
+  "lat": 34.75954,
+  "lon": 32.4213,
+  "source_url": "https://www.openstreetmap.org/node/12669752926",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n12683712563",
+  "kind": "marketplace",
+  "name": {
+   "tr": "Limassol Saturday Market",
+   "en": "Limassol Saturday Market",
+   "el": "Limassol Saturday Market"
+  },
+  "access": "full",
+  "lat": 34.66941,
+  "lon": 33.02565,
+  "source_url": "https://www.openstreetmap.org/node/12683712563",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1273346858",
+  "kind": "hotel",
+  "name": {
+   "tr": "Christofinia",
+   "en": "Christofinia",
+   "el": "Christofinia"
+  },
+  "access": "full",
+  "lat": 34.99001,
+  "lon": 33.96541,
+  "source_url": "https://www.openstreetmap.org/node/1273346858",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n130092612",
+  "kind": "hotel",
+  "name": {
+   "tr": "Coral Beach Hotel & Resort",
+   "en": "Coral Beach Hotel & Resort",
+   "el": "Coral Beach Hotel & Resort"
+  },
+  "access": "full",
+  "lat": 34.8571,
+  "lon": 32.36296,
+  "source_url": "https://www.openstreetmap.org/node/130092612",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13119506802",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Fanis Restaurant",
+   "en": "Fanis Restaurant",
+   "el": "Φανής Στηατόριο"
+  },
+  "access": "full",
+  "lat": 34.67654,
+  "lon": 33.04374,
+  "source_url": "https://www.openstreetmap.org/node/13119506802",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13191988588",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Zephyros - tavern",
+   "en": "Zephyros - tavern",
+   "el": "Zephyros - tavern"
+  },
+  "access": "full",
+  "lat": 34.77928,
+  "lon": 32.40431,
+  "source_url": "https://www.openstreetmap.org/node/13191988588",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13240345997",
+  "kind": "cafe",
+  "name": {
+   "tr": "RaffCafe",
+   "en": "RaffCafe",
+   "el": "RaffCafe"
+  },
+  "access": "partial",
+  "lat": 34.82487,
+  "lon": 32.39216,
+  "source_url": "https://www.openstreetmap.org/node/13240345997",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13448185450",
+  "kind": "cafe",
+  "name": {
+   "tr": "Pùa",
+   "en": "Pùa",
+   "el": "Pùa"
+  },
+  "access": "full",
+  "lat": 35.15783,
+  "lon": 33.34187,
+  "source_url": "https://www.openstreetmap.org/node/13448185450",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13571830496",
+  "kind": "cafe",
+  "name": {
+   "tr": "Cafe Terra",
+   "en": "Cafe Terra",
+   "el": "Cafe Terra"
+  },
+  "access": "full",
+  "lat": 34.68382,
+  "lon": 33.0342,
+  "source_url": "https://www.openstreetmap.org/node/13571830496",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13624689790",
+  "kind": "cafe",
+  "name": {
+   "tr": "Home Cafe",
+   "en": "Home Cafe",
+   "el": "Home Cafe"
+  },
+  "access": "full",
+  "lat": 35.03003,
+  "lon": 32.42015,
+  "source_url": "https://www.openstreetmap.org/node/13624689790",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13649945067",
+  "kind": "hotel",
+  "name": {
+   "tr": "M Boutique Hotel Designed for Adults",
+   "en": "M Boutique Hotel Designed for Adults",
+   "el": "M Boutique Hotel Designed for Adults"
+  },
+  "access": "full",
+  "lat": 34.7565,
+  "lon": 32.4145,
+  "source_url": "https://www.openstreetmap.org/node/13649945067",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13686488168",
+  "kind": "hotel",
+  "name": {
+   "tr": "Pineview Boutique Hotel",
+   "en": "Pineview Boutique Hotel",
+   "el": "Pineview Boutique Hotel"
+  },
+  "access": "partial",
+  "lat": 34.87321,
+  "lon": 32.91902,
+  "source_url": "https://www.openstreetmap.org/node/13686488168",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13776766761",
+  "kind": "museum",
+  "name": {
+   "tr": "Μουσείο Medflora",
+   "en": "Medflora Museum Cyprus",
+   "el": "Μουσείο Medflora"
+  },
+  "access": "partial",
+  "lat": 34.66161,
+  "lon": 32.95274,
+  "source_url": "https://www.openstreetmap.org/node/13776766761",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n138274679",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pizza Express",
+   "en": "Pizza Express",
+   "el": "Pizza Express"
+  },
+  "access": "full",
+  "lat": 34.75588,
+  "lon": 32.41341,
+  "source_url": "https://www.openstreetmap.org/node/138274679",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n138278983",
+  "kind": "restaurant",
+  "name": {
+   "tr": "deck cafe-bar",
+   "en": "deck cafe-bar",
+   "el": "deck cafe-bar"
+  },
+  "access": "full",
+  "lat": 34.75141,
+  "lon": 32.42091,
+  "source_url": "https://www.openstreetmap.org/node/138278983",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n13929596501",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Kelebek Kebap House",
+   "en": "Kelebek Kebap House",
+   "el": "Kelebek Kebap House"
+  },
+  "access": "full",
+  "lat": 35.28439,
+  "lon": 33.27929,
+  "source_url": "https://www.openstreetmap.org/node/13929596501",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n14162422254",
+  "kind": "museum",
+  "name": {
+   "tr": "Postal Museum",
+   "en": "Postal Museum",
+   "el": "Postal Museum"
+  },
+  "access": "full",
+  "lat": 35.17118,
+  "lon": 33.36351,
+  "source_url": "https://www.openstreetmap.org/node/14162422254",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n14167090016",
+  "kind": "museum",
+  "name": {
+   "tr": "Salt and Pepper Museum",
+   "en": "Salt and Pepper Museum",
+   "el": "Salt and Pepper Museum"
+  },
+  "access": "full",
+  "lat": 34.91099,
+  "lon": 33.6337,
+  "source_url": "https://www.openstreetmap.org/node/14167090016",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1428947965",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Ploumin",
+   "en": "Ploumin",
+   "el": "Ploumin"
+  },
+  "access": "full",
+  "lat": 35.02893,
+  "lon": 33.94927,
+  "source_url": "https://www.openstreetmap.org/node/1428947965",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1510310053",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Arapis",
+   "en": "Arapis",
+   "el": "Arapis"
+  },
+  "access": "full",
+  "lat": 34.85799,
+  "lon": 32.36093,
+  "source_url": "https://www.openstreetmap.org/node/1510310053",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1547483189",
+  "kind": "museum",
+  "name": {
+   "tr": "Εθνολογικό Μουσείο Φικάρδου",
+   "en": "Fikardou Rural Museum",
+   "el": "Εθνολογικό Μουσείο Φικάρδου"
+  },
+  "access": "partial",
+  "lat": 34.96013,
+  "lon": 33.17147,
+  "source_url": "https://www.openstreetmap.org/node/1547483189",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1678457200",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Μάντρα του Καμπιού",
+   "en": "Mantra Tou Kampiou",
+   "el": "Μάντρα του Καμπιού"
+  },
+  "access": "full",
+  "lat": 34.95156,
+  "lon": 33.22916,
+  "source_url": "https://www.openstreetmap.org/node/1678457200",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1722295639",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Moustakallis Restaurant",
+   "en": "Moustakallis Restaurant",
+   "el": "Moustakallis Restaurant"
+  },
+  "access": "partial",
+  "lat": 35.03484,
+  "lon": 32.42343,
+  "source_url": "https://www.openstreetmap.org/node/1722295639",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1770210384",
+  "kind": "museum",
+  "name": {
+   "tr": "Αρχαιολογικό Μουσείο Επαρχίας Λεμεσού",
+   "en": "Archaeological Museum of the Limassol District",
+   "el": "Αρχαιολογικό Μουσείο Επαρχίας Λεμεσού"
+  },
+  "access": "full",
+  "lat": 34.68533,
+  "lon": 33.05441,
+  "source_url": "https://www.openstreetmap.org/node/1770210384",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1779934832",
+  "kind": "cafe",
+  "name": {
+   "tr": "Coffee Gallery",
+   "en": "Coffee Gallery",
+   "el": "Coffee Gallery"
+  },
+  "access": "partial",
+  "lat": 34.67206,
+  "lon": 33.04227,
+  "source_url": "https://www.openstreetmap.org/node/1779934832",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n1986001227",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Φράκτης Προδρόμου",
+   "en": "Prodromos Picnic Site",
+   "el": "Φράκτης Προδρόμου"
+  },
+  "access": "full",
+  "lat": 34.94773,
+  "lon": 32.8433,
+  "source_url": "https://www.openstreetmap.org/node/1986001227",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2007734498",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Φράκτης του Ξυλιάτου",
+   "en": "Xyliatos Dam",
+   "el": "Φράκτης του Ξυλιάτου"
+  },
+  "access": "full",
+  "lat": 35.01051,
+  "lon": 33.03767,
+  "source_url": "https://www.openstreetmap.org/node/2007734498",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2011993244",
+  "kind": "hotel",
+  "name": {
+   "tr": "C & A Tourist Apartments",
+   "en": "C & A Tourist Apartments",
+   "el": "C & A Tourist Apartments"
+  },
+  "access": "full",
+  "lat": 35.03664,
+  "lon": 32.4277,
+  "source_url": "https://www.openstreetmap.org/node/2011993244",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2016139257",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Myrra Tavern",
+   "en": "Myrra Tavern",
+   "el": "Myrra Tavern"
+  },
+  "access": "full",
+  "lat": 34.78669,
+  "lon": 32.42609,
+  "source_url": "https://www.openstreetmap.org/node/2016139257",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2028498246",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Καμπί του Καλογήρου",
+   "en": "Kampi Tou Kalogyrou",
+   "el": "Καμπί του Καλογήρου"
+  },
+  "access": "full",
+  "lat": 34.92725,
+  "lon": 32.83231,
+  "source_url": "https://www.openstreetmap.org/node/2028498246",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2095053908",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Cambanella's Steak Restaurant",
+   "en": "Cambanella's Steak Restaurant",
+   "el": "Cambanella's Steak Restaurant"
+  },
+  "access": "full",
+  "lat": 34.97733,
+  "lon": 33.68487,
+  "source_url": "https://www.openstreetmap.org/node/2095053908",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2100647986",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Εν γεύω ταβερνάκι",
+   "en": "En-Yevo Tavernaki",
+   "el": "Εν γεύω ταβερνάκι"
+  },
+  "access": "partial",
+  "lat": 34.98909,
+  "lon": 34.00191,
+  "source_url": "https://www.openstreetmap.org/node/2100647986",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2101780013",
+  "kind": "bar",
+  "name": {
+   "tr": "Liquid",
+   "en": "Liquid",
+   "el": "Liquid"
+  },
+  "access": "full",
+  "lat": 34.98828,
+  "lon": 34.00137,
+  "source_url": "https://www.openstreetmap.org/node/2101780013",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2101780022",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Quadro",
+   "en": "Quadro",
+   "el": "Quadro"
+  },
+  "access": "full",
+  "lat": 34.9885,
+  "lon": 34.00152,
+  "source_url": "https://www.openstreetmap.org/node/2101780022",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n226967316",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa",
+   "el": "Costa"
+  },
+  "access": "full",
+  "lat": 35.16056,
+  "lon": 33.37506,
+  "source_url": "https://www.openstreetmap.org/node/226967316",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2295643132",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Sunset",
+   "en": "Sunset",
+   "el": "Sunset"
+  },
+  "access": "full",
+  "lat": 34.90097,
+  "lon": 32.32877,
+  "source_url": "https://www.openstreetmap.org/node/2295643132",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2296275104",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Kalamies Restaurant",
+   "en": "Kalamies Restaurant",
+   "el": "Kalamies Restaurant"
+  },
+  "access": "partial",
+  "lat": 35.03541,
+  "lon": 34.03858,
+  "source_url": "https://www.openstreetmap.org/node/2296275104",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2400609378",
+  "kind": "cafe",
+  "name": {
+   "tr": "Pontikides - North Pole Cafe",
+   "en": "Pontikides - North Pole Cafe",
+   "el": "Pontikides - North Pole Cafe"
+  },
+  "access": "full",
+  "lat": 35.18965,
+  "lon": 33.38105,
+  "source_url": "https://www.openstreetmap.org/node/2400609378",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n244452689",
+  "kind": "pub",
+  "name": {
+   "tr": "Pralina",
+   "en": "Pralina",
+   "el": "Pralina"
+  },
+  "access": "full",
+  "lat": 35.16569,
+  "lon": 33.3615,
+  "source_url": "https://www.openstreetmap.org/node/244452689",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2517052217",
+  "kind": "attraction",
+  "name": {
+   "tr": "Kimon seafront promenade",
+   "en": "Kimon seafront promenade",
+   "el": "Kimon seafront promenade"
+  },
+  "access": "partial",
+  "lat": 34.91472,
+  "lon": 33.63831,
+  "source_url": "https://www.openstreetmap.org/node/2517052217",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2573078574",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Syrian Arab Friendship Club",
+   "en": "Syrian Arab Friendship Club",
+   "el": "Syrian Arab Friendship Club"
+  },
+  "access": "full",
+  "lat": 34.69937,
+  "lon": 33.09476,
+  "source_url": "https://www.openstreetmap.org/node/2573078574",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n267516741",
+  "kind": "fast_food",
+  "name": {
+   "tr": "McDonald's",
+   "en": "McDonald's",
+   "el": "McDonald's"
+  },
+  "access": "full",
+  "lat": 35.177,
+  "lon": 33.37999,
+  "source_url": "https://www.openstreetmap.org/node/267516741",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2715636173",
+  "kind": "fast_food",
+  "name": {
+   "tr": "IL PARCO Grab & Go",
+   "en": "IL PARCO Grab & Go",
+   "el": "IL PARCO Grab & Go"
+  },
+  "access": "full",
+  "lat": 34.68626,
+  "lon": 33.03579,
+  "source_url": "https://www.openstreetmap.org/node/2715636173",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2765689901",
+  "kind": "camp_site",
+  "name": {
+   "tr": "Adventure Mountain Park",
+   "en": "Adventure Mountain Park",
+   "el": "Adventure Mountain Park"
+  },
+  "access": "full",
+  "lat": 34.95398,
+  "lon": 32.96328,
+  "source_url": "https://www.openstreetmap.org/node/2765689901",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n285468208",
+  "kind": "cafe",
+  "name": {
+   "tr": "Alea",
+   "en": "Alea",
+   "el": "Alea"
+  },
+  "access": "full",
+  "lat": 34.75594,
+  "lon": 32.41588,
+  "source_url": "https://www.openstreetmap.org/node/285468208",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2869913464",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Grazie",
+   "en": "Grazie",
+   "el": "Grazie"
+  },
+  "access": "full",
+  "lat": 34.75743,
+  "lon": 32.41513,
+  "source_url": "https://www.openstreetmap.org/node/2869913464",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2903655764",
+  "kind": "apartment",
+  "name": {
+   "tr": "Palm View Apartment",
+   "en": "Palm View Apartment",
+   "el": "Palm View Apartment"
+  },
+  "access": "partial",
+  "lat": 35.02609,
+  "lon": 34.03772,
+  "source_url": "https://www.openstreetmap.org/node/2903655764",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2903659072",
+  "kind": "apartment",
+  "name": {
+   "tr": "Knights Holiday Apartment",
+   "en": "Knights Holiday Apartment",
+   "el": "Knights Holiday Apartment"
+  },
+  "access": "partial",
+  "lat": 35.03107,
+  "lon": 34.03566,
+  "source_url": "https://www.openstreetmap.org/node/2903659072",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2903691554",
+  "kind": "apartment",
+  "name": {
+   "tr": "Bambos Apartment Spot On Villa Rentals",
+   "en": "Bambos Apartment Spot On Villa Rentals",
+   "el": "Bambos Apartment Spot On Villa Rentals"
+  },
+  "access": "partial",
+  "lat": 35.04828,
+  "lon": 33.99596,
+  "source_url": "https://www.openstreetmap.org/node/2903691554",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2903719384",
+  "kind": "apartment",
+  "name": {
+   "tr": "Tiffany Apartment Spot On Villa Rentals",
+   "en": "Tiffany Apartment Spot On Villa Rentals",
+   "el": "Tiffany Apartment Spot On Villa Rentals"
+  },
+  "access": "partial",
+  "lat": 35.05048,
+  "lon": 33.99327,
+  "source_url": "https://www.openstreetmap.org/node/2903719384",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n291860349",
+  "kind": "attraction",
+  "name": {
+   "tr": "Γεφύρι του Τζιελεφού",
+   "en": "Tzelefos Bridge",
+   "el": "Γεφύρι του Τζιελεφού"
+  },
+  "access": "partial",
+  "lat": 34.88986,
+  "lon": 32.7472,
+  "source_url": "https://www.openstreetmap.org/node/291860349",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2923550392",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Καπουρά",
+   "en": "Kapoura",
+   "el": "Καπουρά"
+  },
+  "access": "full",
+  "lat": 35.01114,
+  "lon": 33.00583,
+  "source_url": "https://www.openstreetmap.org/node/2923550392",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2934089243",
+  "kind": "cafe",
+  "name": {
+   "tr": "Yogartist",
+   "en": "Yogartist",
+   "el": "Yogartist"
+  },
+  "access": "full",
+  "lat": 34.91322,
+  "lon": 33.63768,
+  "source_url": "https://www.openstreetmap.org/node/2934089243",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2936773357",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Moorings",
+   "en": "The Moorings",
+   "el": "The Moorings"
+  },
+  "access": "full",
+  "lat": 34.75576,
+  "lon": 32.41186,
+  "source_url": "https://www.openstreetmap.org/node/2936773357",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2972026152",
+  "kind": "viewpoint",
+  "name": {
+   "tr": "Sunset Point of Cyprus",
+   "en": "Sunset Point of Cyprus",
+   "el": "Sunset Point of Cyprus"
+  },
+  "access": "full",
+  "lat": 34.73729,
+  "lon": 32.43533,
+  "source_url": "https://www.openstreetmap.org/node/2972026152",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n297287214",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Ψαροταβερνα Family Nest",
+   "en": "Fish tavern Family Nest",
+   "el": "Ψαροταβερνα Family Nest"
+  },
+  "access": "full",
+  "lat": 35.13433,
+  "lon": 33.3505,
+  "source_url": "https://www.openstreetmap.org/node/297287214",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n297287224",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Athenon Kylinis Mezedopoleio",
+   "en": "Athenon Kylinis Mezedopoleio",
+   "el": "Athenon Kylinis Mezedopoleio"
+  },
+  "access": "partial",
+  "lat": 35.13324,
+  "lon": 33.35126,
+  "source_url": "https://www.openstreetmap.org/node/297287224",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n2995717332",
+  "kind": "cafe",
+  "name": {
+   "tr": "Chadakhas",
+   "en": "Chadakhas",
+   "el": "Chadakhas"
+  },
+  "access": "full",
+  "lat": 35.17962,
+  "lon": 33.37594,
+  "source_url": "https://www.openstreetmap.org/node/2995717332",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3011034369",
+  "kind": "restaurant",
+  "name": {
+   "tr": "La Casa Di Napa",
+   "en": "La Casa Di Napa",
+   "el": "La Casa Di Napa"
+  },
+  "access": "full",
+  "lat": 34.99029,
+  "lon": 33.98999,
+  "source_url": "https://www.openstreetmap.org/node/3011034369",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3011107041",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Isaac Taverna",
+   "en": "Isaac Taverna",
+   "el": "Isaac Taverna"
+  },
+  "access": "full",
+  "lat": 34.98216,
+  "lon": 34.00123,
+  "source_url": "https://www.openstreetmap.org/node/3011107041",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n301305197",
+  "kind": "hotel",
+  "name": {
+   "tr": "Avlida",
+   "en": "Avlida",
+   "el": "Avlida"
+  },
+  "access": "full",
+  "lat": 34.77762,
+  "lon": 32.40745,
+  "source_url": "https://www.openstreetmap.org/node/301305197",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3015377733",
+  "kind": "cafe",
+  "name": {
+   "tr": "Halfway House",
+   "en": "Halfway House",
+   "el": "Halfway House"
+  },
+  "access": "full",
+  "lat": 35.06243,
+  "lon": 32.46386,
+  "source_url": "https://www.openstreetmap.org/node/3015377733",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n306328821",
+  "kind": "arts_centre",
+  "name": {
+   "tr": "Εν Πλώ",
+   "en": "En Plo",
+   "el": "Εν Πλώ"
+  },
+  "access": "partial",
+  "lat": 34.75454,
+  "lon": 32.40706,
+  "source_url": "https://www.openstreetmap.org/node/306328821",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n306329005",
+  "kind": "cafe",
+  "name": {
+   "tr": "Caffè Nero",
+   "en": "Caffè Nero",
+   "el": "Caffè Nero"
+  },
+  "access": "partial",
+  "lat": 34.75608,
+  "lon": 32.41629,
+  "source_url": "https://www.openstreetmap.org/node/306329005",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3069768825",
+  "kind": "cafe",
+  "name": {
+   "tr": "Arabica Coffee House",
+   "en": "Arabica Coffee House",
+   "el": "Arabica Coffee House"
+  },
+  "access": "full",
+  "lat": 35.14224,
+  "lon": 33.35311,
+  "source_url": "https://www.openstreetmap.org/node/3069768825",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3080629033",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pinia Restaurant",
+   "en": "Pinia Restaurant",
+   "el": "Pinia Restaurant"
+  },
+  "access": "full",
+  "lat": 35.03488,
+  "lon": 34.03273,
+  "source_url": "https://www.openstreetmap.org/node/3080629033",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3096555521",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "E.Pyrga Gelateria - Kritis;Ε. Πυργα",
+   "en": "E.Pyrga Gelateria - Kritis;Ε. Πυργα",
+   "el": "Ε.Πυργά Παγωταρία - Κρήτης"
+  },
+  "access": "partial",
+  "lat": 34.68889,
+  "lon": 33.03718,
+  "source_url": "https://www.openstreetmap.org/node/3096555521",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3098174716",
+  "kind": "cafe",
+  "name": {
+   "tr": "milkbar",
+   "en": "milkbar",
+   "el": "milkbar"
+  },
+  "access": "full",
+  "lat": 34.68687,
+  "lon": 33.05091,
+  "source_url": "https://www.openstreetmap.org/node/3098174716",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n311512395",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Plus Sea",
+   "en": "Plus Sea",
+   "el": "Plus Sea"
+  },
+  "access": "full",
+  "lat": 34.71282,
+  "lon": 33.1567,
+  "source_url": "https://www.openstreetmap.org/node/311512395",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3124495929",
+  "kind": "hotel",
+  "name": {
+   "tr": "Saint Elena Boutique Hotel",
+   "en": "Saint Elena Boutique Hotel",
+   "el": "Saint Elena Boutique Hotel"
+  },
+  "access": "full",
+  "lat": 34.92027,
+  "lon": 33.62834,
+  "source_url": "https://www.openstreetmap.org/node/3124495929",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3136374129",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Fish Tavern Latchi",
+   "en": "Fish Tavern Latchi",
+   "el": "Fish Tavern Latchi"
+  },
+  "access": "full",
+  "lat": 35.04118,
+  "lon": 32.39356,
+  "source_url": "https://www.openstreetmap.org/node/3136374129",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3144247429",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Megaro Tavern",
+   "en": "Megaro Tavern",
+   "el": "Megaro Tavern"
+  },
+  "access": "partial",
+  "lat": 34.67321,
+  "lon": 33.04187,
+  "source_url": "https://www.openstreetmap.org/node/3144247429",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3206385051",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Άγιος Μερκούριος",
+   "en": "Agios Merkourios",
+   "el": "Άγιος Μερκούριος"
+  },
+  "access": "full",
+  "lat": 35.03167,
+  "lon": 32.54956,
+  "source_url": "https://www.openstreetmap.org/node/3206385051",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3212500779",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Ξεροκόλυμπος",
+   "en": "Xerokolympos",
+   "el": "Ξεροκόλυμπος"
+  },
+  "access": "full",
+  "lat": 34.91468,
+  "lon": 32.8424,
+  "source_url": "https://www.openstreetmap.org/node/3212500779",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3294281203",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Curry House",
+   "en": "Curry House",
+   "el": "Curry House"
+  },
+  "access": "full",
+  "lat": 34.75738,
+  "lon": 32.42209,
+  "source_url": "https://www.openstreetmap.org/node/3294281203",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3298549161",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Psarolimano - Ψαρολίμανο Εστιατόριο",
+   "en": "Psarolimano - Ψαρολίμανο Εστιατόριο",
+   "el": "Psarolimano - Ψαρολίμανο Εστιατόριο"
+  },
+  "access": "full",
+  "lat": 34.89893,
+  "lon": 33.63857,
+  "source_url": "https://www.openstreetmap.org/node/3298549161",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3578956799",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Proodos das Kaimakli",
+   "en": "Proodos das Kaimakli",
+   "el": "Proodos das Kaimakli"
+  },
+  "access": "partial",
+  "lat": 35.18588,
+  "lon": 33.37863,
+  "source_url": "https://www.openstreetmap.org/node/3578956799",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3625664640",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Julie's bar",
+   "en": "Julie's bar",
+   "el": "Julie's bar"
+  },
+  "access": "partial",
+  "lat": 34.82259,
+  "lon": 32.40232,
+  "source_url": "https://www.openstreetmap.org/node/3625664640",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3625664665",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Village Inn",
+   "en": "The Village Inn",
+   "el": "The Village Inn"
+  },
+  "access": "partial",
+  "lat": 34.82229,
+  "lon": 32.40307,
+  "source_url": "https://www.openstreetmap.org/node/3625664665",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n370065085",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Πλατάνια",
+   "en": "Platania Picnic Site",
+   "el": "Πλατάνια"
+  },
+  "access": "full",
+  "lat": 34.94735,
+  "lon": 32.9283,
+  "source_url": "https://www.openstreetmap.org/node/370065085",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3735930325",
+  "kind": "bar",
+  "name": {
+   "tr": "Second Cup",
+   "en": "Second Cup",
+   "el": "Second Cup"
+  },
+  "access": "partial",
+  "lat": 34.98236,
+  "lon": 34.00145,
+  "source_url": "https://www.openstreetmap.org/node/3735930325",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n380599872",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pizza Hut",
+   "en": "Pizza Hut",
+   "el": "Pizza Hut"
+  },
+  "access": "partial",
+  "lat": 34.68657,
+  "lon": 33.03554,
+  "source_url": "https://www.openstreetmap.org/node/380599872",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3845059266",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Senso café",
+   "en": "Senso café",
+   "el": "Senso café"
+  },
+  "access": "full",
+  "lat": 35.03981,
+  "lon": 33.98258,
+  "source_url": "https://www.openstreetmap.org/node/3845059266",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n3923743557",
+  "kind": "chalet",
+  "name": {
+   "tr": "Villa Carpe Diem",
+   "en": "Villa Carpe Diem",
+   "el": "Villa Carpe Diem"
+  },
+  "access": "full",
+  "lat": 34.74778,
+  "lon": 33.35585,
+  "source_url": "https://www.openstreetmap.org/node/3923743557",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4100600590",
+  "kind": "attraction",
+  "name": {
+   "tr": "FantasyBoatParty",
+   "en": "FantasyBoatParty",
+   "el": "FantasyBoatParty"
+  },
+  "access": "full",
+  "lat": 34.98112,
+  "lon": 34.00354,
+  "source_url": "https://www.openstreetmap.org/node/4100600590",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n418996952",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Cinnabon",
+   "en": "Cinnabon",
+   "el": "Cinnabon"
+  },
+  "access": "full",
+  "lat": 34.65351,
+  "lon": 32.99691,
+  "source_url": "https://www.openstreetmap.org/node/418996952",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n421272708",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa",
+   "el": "Costa"
+  },
+  "access": "full",
+  "lat": 34.65259,
+  "lon": 32.99739,
+  "source_url": "https://www.openstreetmap.org/node/421272708",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n421272709",
+  "kind": "cafe",
+  "name": {
+   "tr": "Marrone Rosso",
+   "en": "Marrone Rosso",
+   "el": "Marrone Rosso"
+  },
+  "access": "full",
+  "lat": 34.6529,
+  "lon": 32.99731,
+  "source_url": "https://www.openstreetmap.org/node/421272709",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4265639792",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Mandra Tavern",
+   "en": "Mandra Tavern",
+   "el": "Mandra Tavern"
+  },
+  "access": "full",
+  "lat": 34.75693,
+  "lon": 32.41638,
+  "source_url": "https://www.openstreetmap.org/node/4265639792",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4282979989",
+  "kind": "cafe",
+  "name": {
+   "tr": "Coffeebrands Paphos",
+   "en": "Coffeebrands Paphos",
+   "el": "Coffeebrands Paphos"
+  },
+  "access": "full",
+  "lat": 34.77687,
+  "lon": 32.42886,
+  "source_url": "https://www.openstreetmap.org/node/4282979989",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4297552189",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Oasen",
+   "en": "Oasen",
+   "el": "Oasen"
+  },
+  "access": "full",
+  "lat": 34.75585,
+  "lon": 32.41482,
+  "source_url": "https://www.openstreetmap.org/node/4297552189",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4304614792",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Old Town restaurant",
+   "en": "The Old Town restaurant",
+   "el": "The Old Town restaurant"
+  },
+  "access": "partial",
+  "lat": 35.03368,
+  "lon": 32.42584,
+  "source_url": "https://www.openstreetmap.org/node/4304614792",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4335686089",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Geusikleous 62",
+   "en": "Geusikleous 62",
+   "el": "Geusikleous 62"
+  },
+  "access": "full",
+  "lat": 35.14231,
+  "lon": 33.35289,
+  "source_url": "https://www.openstreetmap.org/node/4335686089",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4351814189",
+  "kind": "cafe",
+  "name": {
+   "tr": "Mpriki Cafe-Bar",
+   "en": "Mpriki Cafe-Bar",
+   "el": "Μπρίκι"
+  },
+  "access": "full",
+  "lat": 35.15968,
+  "lon": 33.37545,
+  "source_url": "https://www.openstreetmap.org/node/4351814189",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n436769509",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Gyros tou Cosmou",
+   "en": "Gyros tou Cosmou",
+   "el": "Gyros tou Cosmou"
+  },
+  "access": "full",
+  "lat": 34.65295,
+  "lon": 32.99711,
+  "source_url": "https://www.openstreetmap.org/node/436769509",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4405286489",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Mimino",
+   "en": "Mimino",
+   "el": "Mimino"
+  },
+  "access": "partial",
+  "lat": 34.76609,
+  "lon": 32.41896,
+  "source_url": "https://www.openstreetmap.org/node/4405286489",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4417390294",
+  "kind": "cafe",
+  "name": {
+   "tr": "Sweet Corner",
+   "en": "Sweet Corner",
+   "el": "Sweet Corner"
+  },
+  "access": "full",
+  "lat": 35.15986,
+  "lon": 33.37538,
+  "source_url": "https://www.openstreetmap.org/node/4417390294",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4753112024",
+  "kind": "cafe",
+  "name": {
+   "tr": "Starbucks",
+   "en": "Starbucks",
+   "el": "Starbucks"
+  },
+  "access": "full",
+  "lat": 35.17214,
+  "lon": 33.36121,
+  "source_url": "https://www.openstreetmap.org/node/4753112024",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4777124321",
+  "kind": "cafe",
+  "name": {
+   "tr": "The Weaving Mill",
+   "en": "The Weaving Mill",
+   "el": "Υφαντουργείο"
+  },
+  "access": "partial",
+  "lat": 35.17347,
+  "lon": 33.36383,
+  "source_url": "https://www.openstreetmap.org/node/4777124321",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4781910521",
+  "kind": "bar",
+  "name": {
+   "tr": "Lighthouse Beach Bar",
+   "en": "Lighthouse beach bar",
+   "el": "Lighthouse Beach Bar"
+  },
+  "access": "full",
+  "lat": 34.76447,
+  "lon": 32.40688,
+  "source_url": "https://www.openstreetmap.org/node/4781910521",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4793814235",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Hunan",
+   "en": "Hunan",
+   "el": "Hunan"
+  },
+  "access": "full",
+  "lat": 34.76582,
+  "lon": 32.41109,
+  "source_url": "https://www.openstreetmap.org/node/4793814235",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4820387121",
+  "kind": "restaurant",
+  "name": {
+   "tr": "To Kipriakon",
+   "en": "To Kipriakon",
+   "el": "To Kipriakon"
+  },
+  "access": "full",
+  "lat": 34.6706,
+  "lon": 33.04247,
+  "source_url": "https://www.openstreetmap.org/node/4820387121",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4821054104",
+  "kind": "attraction",
+  "name": {
+   "tr": "Kamara tou Koraka Natural Bridge",
+   "en": "Sinners'es bridge",
+   "el": "Καμάρα του Κόρακα"
+  },
+  "access": "full",
+  "lat": 34.97175,
+  "lon": 34.07523,
+  "source_url": "https://www.openstreetmap.org/node/4821054104",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4841547321",
+  "kind": "museum",
+  "name": {
+   "tr": "Μουσείο Ιστορικού και Κλασσικού Αυτοκινήτου",
+   "en": "Cyprus Historic & Classic Motor Museum",
+   "el": "Μουσείο Ιστορικού και Κλασσικού Αυτοκινήτου"
+  },
+  "access": "full",
+  "lat": 34.66561,
+  "lon": 32.99301,
+  "source_url": "https://www.openstreetmap.org/node/4841547321",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4895208788",
+  "kind": "hotel",
+  "name": {
+   "tr": "Blazer Residence",
+   "en": "Blazer Residence",
+   "el": "Blazer Residence"
+  },
+  "access": "full",
+  "lat": 34.91549,
+  "lon": 33.63551,
+  "source_url": "https://www.openstreetmap.org/node/4895208788",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4986696721",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Georgia's AVLI Tavern",
+   "en": "Georgia's AVLI Tavern",
+   "el": "Η Αυλή της Κυρά Γιωργαινας"
+  },
+  "access": "full",
+  "lat": 35.01736,
+  "lon": 34.04791,
+  "source_url": "https://www.openstreetmap.org/node/4986696721",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4999332360",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Steak House",
+   "en": "The Steak House",
+   "el": "The Steak House"
+  },
+  "access": "full",
+  "lat": 34.6705,
+  "lon": 33.04389,
+  "source_url": "https://www.openstreetmap.org/node/4999332360",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4999332361",
+  "kind": "cafe",
+  "name": {
+   "tr": "Diamante Blu",
+   "en": "Diamante Blu",
+   "el": "Diamante Blu"
+  },
+  "access": "full",
+  "lat": 34.67026,
+  "lon": 33.04399,
+  "source_url": "https://www.openstreetmap.org/node/4999332361",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n4999332362",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Gin Fish, seafood bar",
+   "en": "Gin Fish, seafood bar",
+   "el": "Gin Fish, seafood bar"
+  },
+  "access": "full",
+  "lat": 34.67002,
+  "lon": 33.04408,
+  "source_url": "https://www.openstreetmap.org/node/4999332362",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5009551854",
+  "kind": "hotel",
+  "name": {
+   "tr": "Castelli",
+   "en": "Castelli",
+   "el": "Castelli"
+  },
+  "access": "full",
+  "lat": 35.17263,
+  "lon": 33.35767,
+  "source_url": "https://www.openstreetmap.org/node/5009551854",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5022337720",
+  "kind": "museum",
+  "name": {
+   "tr": "Βυζαντινό Μουσείο Αγίου Λαζάρου",
+   "en": "Byzantine Museum Saint Lazarus",
+   "el": "Βυζαντινό Μουσείο Αγίου Λαζάρου"
+  },
+  "access": "full",
+  "lat": 34.91143,
+  "lon": 33.63457,
+  "source_url": "https://www.openstreetmap.org/node/5022337720",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5053273726",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Ocean Basket",
+   "en": "Ocean Basket",
+   "el": "Ocean Basket"
+  },
+  "access": "full",
+  "lat": 34.65256,
+  "lon": 32.99678,
+  "source_url": "https://www.openstreetmap.org/node/5053273726",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5081954521",
+  "kind": "cafe",
+  "name": {
+   "tr": "7 Κλειδιά",
+   "en": "7 Keys",
+   "el": "7 Κλειδιά"
+  },
+  "access": "partial",
+  "lat": 35.17311,
+  "lon": 33.36431,
+  "source_url": "https://www.openstreetmap.org/node/5081954521",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5114426823",
+  "kind": "cafe",
+  "name": {
+   "tr": "καφενείο χαράτσι",
+   "en": "καφενείο χαράτσι",
+   "el": "καφενείο χαράτσι"
+  },
+  "access": "partial",
+  "lat": 35.17465,
+  "lon": 33.36562,
+  "source_url": "https://www.openstreetmap.org/node/5114426823",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5139356522",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa Coffee",
+   "el": "Costa"
+  },
+  "access": "full",
+  "lat": 34.76474,
+  "lon": 32.41312,
+  "source_url": "https://www.openstreetmap.org/node/5139356522",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5139406521",
+  "kind": "cafe",
+  "name": {
+   "tr": "Caffè Nero",
+   "en": "Caffè Nero",
+   "el": "Caffè Nero"
+  },
+  "access": "full",
+  "lat": 34.7648,
+  "lon": 32.41339,
+  "source_url": "https://www.openstreetmap.org/node/5139406521",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5169532000",
+  "kind": "museum",
+  "name": {
+   "tr": "Archeological exhibition",
+   "en": "Archeological exhibition",
+   "el": "Archeological exhibition"
+  },
+  "access": "partial",
+  "lat": 35.34185,
+  "lon": 33.32268,
+  "source_url": "https://www.openstreetmap.org/node/5169532000",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5169540296",
+  "kind": "museum",
+  "name": {
+   "tr": "A visual introduction exhibition",
+   "en": "A visual introduction exhibition",
+   "el": "A visual introduction exhibition"
+  },
+  "access": "partial",
+  "lat": 35.34176,
+  "lon": 33.32187,
+  "source_url": "https://www.openstreetmap.org/node/5169540296",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5189491841",
+  "kind": "cafe",
+  "name": {
+   "tr": "Gloria Jean's",
+   "en": "Gloria Jean's",
+   "el": "Gloria Jean's"
+  },
+  "access": "full",
+  "lat": 35.13952,
+  "lon": 33.36483,
+  "source_url": "https://www.openstreetmap.org/node/5189491841",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5351545622",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Παναγία Γαλακτοτροφούσσ",
+   "en": "Παναγία Γαλακτοτροφούσσ",
+   "el": "Παναγία Γαλακτοτροφούσσ"
+  },
+  "access": "partial",
+  "lat": 34.81683,
+  "lon": 32.91049,
+  "source_url": "https://www.openstreetmap.org/node/5351545622",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5541996823",
+  "kind": "theatre",
+  "name": {
+   "tr": "Castle Square",
+   "en": "Castle Square",
+   "el": "Castle Square"
+  },
+  "access": "full",
+  "lat": 34.7539,
+  "lon": 32.40732,
+  "source_url": "https://www.openstreetmap.org/node/5541996823",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5591021322",
+  "kind": "cafe",
+  "name": {
+   "tr": "Mar Bianco Cafe",
+   "en": "Mar Bianco Cafe",
+   "el": "Mar Bianco Cafe"
+  },
+  "access": "partial",
+  "lat": 34.75543,
+  "lon": 32.41291,
+  "source_url": "https://www.openstreetmap.org/node/5591021322",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5613304121",
+  "kind": "viewpoint",
+  "name": {
+   "tr": "Lighthouse",
+   "en": "Lighthouse",
+   "el": "Lighthouse"
+  },
+  "access": "partial",
+  "lat": 34.98119,
+  "lon": 34.00442,
+  "source_url": "https://www.openstreetmap.org/node/5613304121",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5617732722",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Pagotomania Gelato",
+   "en": "Pagotomania Gelato",
+   "el": "Pagotomania Gelato"
+  },
+  "access": "full",
+  "lat": 34.75576,
+  "lon": 32.41456,
+  "source_url": "https://www.openstreetmap.org/node/5617732722",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622308770",
+  "kind": "restaurant",
+  "name": {
+   "tr": "TGI Fridays",
+   "en": "TGI Fridays",
+   "el": "TGI Fridays"
+  },
+  "access": "full",
+  "lat": 34.65282,
+  "lon": 32.99673,
+  "source_url": "https://www.openstreetmap.org/node/5622308770",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622341195",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Cold Stone Creamery",
+   "en": "Cold Stone Creamery",
+   "el": "Cold Stone Creamery"
+  },
+  "access": "full",
+  "lat": 34.65327,
+  "lon": 32.99691,
+  "source_url": "https://www.openstreetmap.org/node/5622341195",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622354101",
+  "kind": "cafe",
+  "name": {
+   "tr": "Grygoris",
+   "en": "Grygoris",
+   "el": "Γρηγόρης μικρογεύματα"
+  },
+  "access": "full",
+  "lat": 34.65294,
+  "lon": 32.99723,
+  "source_url": "https://www.openstreetmap.org/node/5622354101",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622355314",
+  "kind": "fast_food",
+  "name": {
+   "tr": "KFC",
+   "en": "KFC",
+   "el": "KFC"
+  },
+  "access": "full",
+  "lat": 34.65252,
+  "lon": 32.99731,
+  "source_url": "https://www.openstreetmap.org/node/5622355314",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622355315",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pizza Hut",
+   "en": "Pizza Hut",
+   "el": "Pizza Hut"
+  },
+  "access": "full",
+  "lat": 34.653,
+  "lon": 32.99677,
+  "source_url": "https://www.openstreetmap.org/node/5622355315",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622356731",
+  "kind": "cafe",
+  "name": {
+   "tr": "Espressamenre illy",
+   "en": "Espressamenre illy",
+   "el": "Espressamenre illy"
+  },
+  "access": "full",
+  "lat": 34.65234,
+  "lon": 32.99692,
+  "source_url": "https://www.openstreetmap.org/node/5622356731",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622365626",
+  "kind": "fast_food",
+  "name": {
+   "tr": "McDonald's",
+   "en": "McDonald's",
+   "el": "McDonald's"
+  },
+  "access": "full",
+  "lat": 34.65296,
+  "lon": 32.99705,
+  "source_url": "https://www.openstreetmap.org/node/5622365626",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622368406",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Subway",
+   "en": "Subway",
+   "el": "Subway"
+  },
+  "access": "full",
+  "lat": 34.65243,
+  "lon": 32.99725,
+  "source_url": "https://www.openstreetmap.org/node/5622368406",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622373057",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Taco Bell",
+   "en": "Taco Bell",
+   "el": "Taco Bell"
+  },
+  "access": "full",
+  "lat": 34.65257,
+  "lon": 32.99735,
+  "source_url": "https://www.openstreetmap.org/node/5622373057",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5622373944",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Xie Xie",
+   "en": "Xie Xie",
+   "el": "Xie Xie"
+  },
+  "access": "full",
+  "lat": 34.65295,
+  "lon": 32.99716,
+  "source_url": "https://www.openstreetmap.org/node/5622373944",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5626674425",
+  "kind": "bar",
+  "name": {
+   "tr": "The George",
+   "en": "The George",
+   "el": "The George"
+  },
+  "access": "full",
+  "lat": 35.34054,
+  "lon": 33.32011,
+  "source_url": "https://www.openstreetmap.org/node/5626674425",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n564687139",
+  "kind": "archaeological_site",
+  "name": {
+   "tr": "Τάφος 3",
+   "en": "Tomb 3",
+   "el": "Τάφος 3"
+  },
+  "access": "partial",
+  "lat": 34.77589,
+  "lon": 32.40495,
+  "source_url": "https://www.openstreetmap.org/node/564687139",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5729828028",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Roof Burger Bar",
+   "en": "Roof Burger Bar",
+   "el": "Roof Burger Bar"
+  },
+  "access": "full",
+  "lat": 34.98497,
+  "lon": 34.01353,
+  "source_url": "https://www.openstreetmap.org/node/5729828028",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n577265752",
+  "kind": "cafe",
+  "name": {
+   "tr": "Thalassokoritso",
+   "en": "Thalassokoritso",
+   "el": "Θαλασσοκόριτσο Cafe"
+  },
+  "access": "full",
+  "lat": 34.68731,
+  "lon": 33.06651,
+  "source_url": "https://www.openstreetmap.org/node/577265752",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5792781288",
+  "kind": "hotel",
+  "name": {
+   "tr": "The Mill Hotel",
+   "en": "The Mill Hotel",
+   "el": "The Mill Hotel"
+  },
+  "access": "partial",
+  "lat": 34.9894,
+  "lon": 32.90162,
+  "source_url": "https://www.openstreetmap.org/node/5792781288",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5795108868",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Taste Of Thai",
+   "en": "Taste Of Thai",
+   "el": "Taste Of Thai"
+  },
+  "access": "partial",
+  "lat": 34.81993,
+  "lon": 32.4108,
+  "source_url": "https://www.openstreetmap.org/node/5795108868",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5849420086",
+  "kind": "cafe",
+  "name": {
+   "tr": "Second Cup",
+   "en": "Second Cup",
+   "el": "Second Cup"
+  },
+  "access": "full",
+  "lat": 35.14912,
+  "lon": 33.39233,
+  "source_url": "https://www.openstreetmap.org/node/5849420086",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5885430585",
+  "kind": "cafe",
+  "name": {
+   "tr": "The 3 Little Pigs",
+   "en": "The 3 Little Pigs",
+   "el": "The 3 Little Pigs"
+  },
+  "access": "full",
+  "lat": 34.76612,
+  "lon": 32.41082,
+  "source_url": "https://www.openstreetmap.org/node/5885430585",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5913666237",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Da Vinci Gelateria",
+   "en": "Da Vinci Gelateria",
+   "el": "Da Vinci Gelateria"
+  },
+  "access": "partial",
+  "lat": 34.75439,
+  "lon": 32.40695,
+  "source_url": "https://www.openstreetmap.org/node/5913666237",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5929323093",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Da Vinci",
+   "en": "Da Vinci",
+   "el": "Da Vinci"
+  },
+  "access": "partial",
+  "lat": 35.05611,
+  "lon": 32.34625,
+  "source_url": "https://www.openstreetmap.org/node/5929323093",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5939105963",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Ασίνου",
+   "en": "Asinou",
+   "el": "Ασίνου"
+  },
+  "access": "full",
+  "lat": 35.0559,
+  "lon": 32.98261,
+  "source_url": "https://www.openstreetmap.org/node/5939105963",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5943274855",
+  "kind": "attraction",
+  "name": {
+   "tr": "Venetian Column",
+   "en": "Venetian Column",
+   "el": "Venetian Column"
+  },
+  "access": "full",
+  "lat": 35.17812,
+  "lon": 33.3609,
+  "source_url": "https://www.openstreetmap.org/node/5943274855",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5959454486",
+  "kind": "cafe",
+  "name": {
+   "tr": "Patisserie Amelie (Sunrise Pearl)",
+   "en": "Patisserie Amelie (Sunrise Pearl)",
+   "el": "Patisserie Amelie (Sunrise Pearl)"
+  },
+  "access": "full",
+  "lat": 35.01582,
+  "lon": 34.05198,
+  "source_url": "https://www.openstreetmap.org/node/5959454486",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5960948323",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Bacchus",
+   "en": "Bacchus",
+   "el": "Bacchus"
+  },
+  "access": "full",
+  "lat": 34.75554,
+  "lon": 32.41369,
+  "source_url": "https://www.openstreetmap.org/node/5960948323",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5961242229",
+  "kind": "pub",
+  "name": {
+   "tr": "The Wooden Pub",
+   "en": "The Wooden Pub",
+   "el": "The Wooden Pub"
+  },
+  "access": "full",
+  "lat": 34.75556,
+  "lon": 32.4134,
+  "source_url": "https://www.openstreetmap.org/node/5961242229",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5979470787",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Mamma Mia",
+   "en": "Mamma Mia",
+   "el": "Mamma Mia"
+  },
+  "access": "full",
+  "lat": 34.76816,
+  "lon": 32.41084,
+  "source_url": "https://www.openstreetmap.org/node/5979470787",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n5979470792",
+  "kind": "pub",
+  "name": {
+   "tr": "Pit Stop",
+   "en": "Pit Stop",
+   "el": "Pit Stop"
+  },
+  "access": "full",
+  "lat": 34.76762,
+  "lon": 32.41075,
+  "source_url": "https://www.openstreetmap.org/node/5979470792",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n60210129",
+  "kind": "hotel",
+  "name": {
+   "tr": "Louis Phaethon Beach",
+   "en": "Louis Phaethon Beach",
+   "el": "Louis Phaethon Beach"
+  },
+  "access": "full",
+  "lat": 34.73714,
+  "lon": 32.43797,
+  "source_url": "https://www.openstreetmap.org/node/60210129",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n60210168",
+  "kind": "hotel",
+  "name": {
+   "tr": "Louis Imperial Beach",
+   "en": "Louis Imperial Beach",
+   "el": "Louis Imperial Beach"
+  },
+  "access": "full",
+  "lat": 34.74476,
+  "lon": 32.42684,
+  "source_url": "https://www.openstreetmap.org/node/60210168",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n60219941",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Molos",
+   "en": "Molos",
+   "el": "Molos"
+  },
+  "access": "full",
+  "lat": 35.04099,
+  "lon": 32.39423,
+  "source_url": "https://www.openstreetmap.org/node/60219941",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6047356804",
+  "kind": "museum",
+  "name": {
+   "tr": "Τοπικό Αρχαιολογικό Moυσείο Μαρίου-Αρσινόης",
+   "en": "Local Archaeological Museum of Marion-Arsinoe",
+   "el": "Τοπικό Αρχαιολογικό Moυσείο Μαρίου-Αρσινόης"
+  },
+  "access": "full",
+  "lat": 35.03553,
+  "lon": 32.42708,
+  "source_url": "https://www.openstreetmap.org/node/6047356804",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6071904919",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Burger King",
+   "en": "Burger King",
+   "el": "Burger King"
+  },
+  "access": "full",
+  "lat": 34.87064,
+  "lon": 33.60927,
+  "source_url": "https://www.openstreetmap.org/node/6071904919",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6185698188",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Beba",
+   "en": "Beba",
+   "el": "Beba"
+  },
+  "access": "full",
+  "lat": 35.16884,
+  "lon": 33.36975,
+  "source_url": "https://www.openstreetmap.org/node/6185698188",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6228578385",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Αρκολαχανιά",
+   "en": "Αρκολαχανιά",
+   "el": "Αρκολαχανιά"
+  },
+  "access": "full",
+  "lat": 34.89331,
+  "lon": 32.90587,
+  "source_url": "https://www.openstreetmap.org/node/6228578385",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6337194125",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Άγιος Αντώνιος",
+   "en": "Agios Antonios",
+   "el": "Άγιος Αντώνιος"
+  },
+  "access": "full",
+  "lat": 35.00949,
+  "lon": 33.96728,
+  "source_url": "https://www.openstreetmap.org/node/6337194125",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6337230740",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Ριζοελιά",
+   "en": "Rizoelia",
+   "el": "Ριζοελιά"
+  },
+  "access": "full",
+  "lat": 34.94296,
+  "lon": 33.57006,
+  "source_url": "https://www.openstreetmap.org/node/6337230740",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6367381513",
+  "kind": "cafe",
+  "name": {
+   "tr": "Gelamo",
+   "en": "Gelamo",
+   "el": "Gelamo"
+  },
+  "access": "full",
+  "lat": 34.75552,
+  "lon": 32.40809,
+  "source_url": "https://www.openstreetmap.org/node/6367381513",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6407666342",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Εστιατόριο της Ευρούλλας",
+   "en": "Restaurant Evroullas",
+   "el": "Εστιατόριο της Ευρούλλας"
+  },
+  "access": "full",
+  "lat": 35.17101,
+  "lon": 33.36149,
+  "source_url": "https://www.openstreetmap.org/node/6407666342",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6495706587",
+  "kind": "cafe",
+  "name": {
+   "tr": "Tucano Coffee",
+   "en": "Tucano Coffee",
+   "el": "Tucano Coffee"
+  },
+  "access": "full",
+  "lat": 34.68183,
+  "lon": 33.04344,
+  "source_url": "https://www.openstreetmap.org/node/6495706587",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6595322985",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pizzeria Italiana La Sardegna da Gino",
+   "en": "Pizzeria Italiana La Sardegna da Gino",
+   "el": "Pizzeria Italiana La Sardegna da Gino"
+  },
+  "access": "partial",
+  "lat": 34.76571,
+  "lon": 32.41463,
+  "source_url": "https://www.openstreetmap.org/node/6595322985",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6622298385",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa",
+   "el": "Costa"
+  },
+  "access": "partial",
+  "lat": 35.01751,
+  "lon": 34.05006,
+  "source_url": "https://www.openstreetmap.org/node/6622298385",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6929607785",
+  "kind": "cafe",
+  "name": {
+   "tr": "The Cookhouse",
+   "en": "Cookhouse",
+   "el": "The Cookhouse"
+  },
+  "access": "full",
+  "lat": 34.68244,
+  "lon": 33.04691,
+  "source_url": "https://www.openstreetmap.org/node/6929607785",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n6936695571",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Meraki Market Cafe",
+   "en": "Meraki Market Cafe",
+   "el": "Meraki Market Cafe"
+  },
+  "access": "full",
+  "lat": 34.8041,
+  "lon": 32.39794,
+  "source_url": "https://www.openstreetmap.org/node/6936695571",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n699665572",
+  "kind": "cafe",
+  "name": {
+   "tr": "Tea For Two",
+   "en": "Tea For Two",
+   "el": "Tea For Two"
+  },
+  "access": "full",
+  "lat": 34.76957,
+  "lon": 32.41078,
+  "source_url": "https://www.openstreetmap.org/node/699665572",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n7093079985",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Fresh Food kitchen in market center",
+   "en": "Fresh Food kitchen in market center",
+   "el": "Fresh Food kitchen in market center"
+  },
+  "access": "full",
+  "lat": 34.76721,
+  "lon": 32.41642,
+  "source_url": "https://www.openstreetmap.org/node/7093079985",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n717640820",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pavilion",
+   "en": "Pavilion",
+   "el": "Pavilion"
+  },
+  "access": "full",
+  "lat": 34.86741,
+  "lon": 33.30557,
+  "source_url": "https://www.openstreetmap.org/node/717640820",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n7221668709",
+  "kind": "cafe",
+  "name": {
+   "tr": "Cafe 66",
+   "en": "Cafe 66",
+   "el": "Cafe 66"
+  },
+  "access": "partial",
+  "lat": 34.86164,
+  "lon": 33.59479,
+  "source_url": "https://www.openstreetmap.org/node/7221668709",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n763170892",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Εκδρομικός Χώρος Αγίων Αναργύρων",
+   "en": "Agioi Anargyroi Picnic Site",
+   "el": "Εκδρομικός Χώρος Αγίων Αναργύρων"
+  },
+  "access": "full",
+  "lat": 34.97529,
+  "lon": 34.07216,
+  "source_url": "https://www.openstreetmap.org/node/763170892",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n763170916",
+  "kind": "hotel",
+  "name": {
+   "tr": "Cavo Maris",
+   "en": "Cavo Maris",
+   "el": "Cavo Maris"
+  },
+  "access": "full",
+  "lat": 35.00073,
+  "lon": 34.06391,
+  "source_url": "https://www.openstreetmap.org/node/763170916",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n772788984",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Columbia Steak House",
+   "en": "Columbia Steak House",
+   "el": "Columbia Steak House"
+  },
+  "access": "full",
+  "lat": 34.67729,
+  "lon": 33.04803,
+  "source_url": "https://www.openstreetmap.org/node/772788984",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n7792360547",
+  "kind": "cafe",
+  "name": {
+   "tr": "Arabica Coffee House",
+   "en": "Arabica Coffee House",
+   "el": "Arabica Coffee House"
+  },
+  "access": "full",
+  "lat": 34.8042,
+  "lon": 32.39791,
+  "source_url": "https://www.openstreetmap.org/node/7792360547",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8533524217",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Stoa",
+   "en": "Stoa",
+   "el": "Stoa"
+  },
+  "access": "full",
+  "lat": 34.91131,
+  "lon": 33.63533,
+  "source_url": "https://www.openstreetmap.org/node/8533524217",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8719475486",
+  "kind": "cafe",
+  "name": {
+   "tr": "Nomad",
+   "en": "Nomad",
+   "el": "Nomad"
+  },
+  "access": "partial",
+  "lat": 34.68303,
+  "lon": 33.04821,
+  "source_url": "https://www.openstreetmap.org/node/8719475486",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8869448340",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Tiflis",
+   "en": "Tiflis",
+   "el": "Tiflis"
+  },
+  "access": "full",
+  "lat": 34.69372,
+  "lon": 33.08412,
+  "source_url": "https://www.openstreetmap.org/node/8869448340",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8978438869",
+  "kind": "bar",
+  "name": {
+   "tr": "Kinky",
+   "en": "Kinky",
+   "el": "Kinky"
+  },
+  "access": "full",
+  "lat": 34.7804,
+  "lon": 32.42154,
+  "source_url": "https://www.openstreetmap.org/node/8978438869",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8990492489",
+  "kind": "bar",
+  "name": {
+   "tr": "Mr Tippler",
+   "en": "Mr Tippler",
+   "el": "Mr Tippler"
+  },
+  "access": "full",
+  "lat": 34.77742,
+  "lon": 32.42078,
+  "source_url": "https://www.openstreetmap.org/node/8990492489",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n8996608540",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Η βρύση του γερόλακκου",
+   "en": "Η βρύση του γερόλακκου",
+   "el": "Η βρύση του γερόλακκου"
+  },
+  "access": "full",
+  "lat": 34.83644,
+  "lon": 32.47364,
+  "source_url": "https://www.openstreetmap.org/node/8996608540",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9172500117",
+  "kind": "bar",
+  "name": {
+   "tr": "Nalu Cocktail Bar",
+   "en": "Nalu Cocktail Bar",
+   "el": "Nalu Cocktail Bar"
+  },
+  "access": "full",
+  "lat": 35.01553,
+  "lon": 34.05201,
+  "source_url": "https://www.openstreetmap.org/node/9172500117",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9174489018",
+  "kind": "restaurant",
+  "name": {
+   "tr": "PAPAYA Restaurant Bar & Club",
+   "en": "PAPAYA Restaurant Bar & Club",
+   "el": "PAPAYA Restaurant Bar & Club"
+  },
+  "access": "full",
+  "lat": 35.1425,
+  "lon": 32.83761,
+  "source_url": "https://www.openstreetmap.org/node/9174489018",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9210135392",
+  "kind": "cafe",
+  "name": {
+   "tr": "IKEA Café",
+   "en": "IKEA Café",
+   "el": "IKEA Café"
+  },
+  "access": "full",
+  "lat": 34.68753,
+  "lon": 33.01029,
+  "source_url": "https://www.openstreetmap.org/node/9210135392",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n946973182",
+  "kind": "fast_food",
+  "name": {
+   "tr": "KFC",
+   "en": "KFC",
+   "el": "KFC"
+  },
+  "access": "full",
+  "lat": 35.01567,
+  "lon": 34.05217,
+  "source_url": "https://www.openstreetmap.org/node/946973182",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n947267629",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Burgers & More",
+   "en": "Burgers & More",
+   "el": "Burgers & More"
+  },
+  "access": "full",
+  "lat": 35.01601,
+  "lon": 34.05137,
+  "source_url": "https://www.openstreetmap.org/node/947267629",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n948919323",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Hippocampus",
+   "en": "Hippocampus",
+   "el": "Hippocampus"
+  },
+  "access": "full",
+  "lat": 35.01665,
+  "lon": 34.05037,
+  "source_url": "https://www.openstreetmap.org/node/948919323",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n948919470",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Sto Apse Svise",
+   "en": "Sto Apse Svise",
+   "el": "Στο Άψε Σβήσε"
+  },
+  "access": "full",
+  "lat": 35.01316,
+  "lon": 34.05482,
+  "source_url": "https://www.openstreetmap.org/node/948919470",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n948919483",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Paladela",
+   "en": "Paladela",
+   "el": "Paladela"
+  },
+  "access": "full",
+  "lat": 35.01278,
+  "lon": 34.05565,
+  "source_url": "https://www.openstreetmap.org/node/948919483",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n952658792",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Los Hermanos",
+   "en": "Los Hermanos",
+   "el": "Los Hermanos"
+  },
+  "access": "full",
+  "lat": 35.01795,
+  "lon": 34.04856,
+  "source_url": "https://www.openstreetmap.org/node/952658792",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n957645237",
+  "kind": "restaurant",
+  "name": {
+   "tr": "To Ellinadiko",
+   "en": "To Ellinadiko",
+   "el": "To Ellinadiko"
+  },
+  "access": "partial",
+  "lat": 35.00117,
+  "lon": 34.06112,
+  "source_url": "https://www.openstreetmap.org/node/957645237",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9630956870",
+  "kind": "cafe",
+  "name": {
+   "tr": "Best of KINGS",
+   "en": "Best of KINGS",
+   "el": "Best of KINGS"
+  },
+  "access": "partial",
+  "lat": 34.76603,
+  "lon": 32.41047,
+  "source_url": "https://www.openstreetmap.org/node/9630956870",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9630956875",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Tomas's Jungle",
+   "en": "Tomas's Jungle",
+   "el": "Tomas's Jungle"
+  },
+  "access": "full",
+  "lat": 34.76671,
+  "lon": 32.41033,
+  "source_url": "https://www.openstreetmap.org/node/9630956875",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n9721421260",
+  "kind": "hotel",
+  "name": {
+   "tr": "Altius Boutique Hotel",
+   "en": "Altius Boutique Hotel",
+   "el": "Altius Boutique Hotel"
+  },
+  "access": "full",
+  "lat": 35.16877,
+  "lon": 33.34724,
+  "source_url": "https://www.openstreetmap.org/node/9721421260",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n977597095",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Chix Chox",
+   "en": "Chix Chox",
+   "el": "Chix Chox"
+  },
+  "access": "partial",
+  "lat": 35.03525,
+  "lon": 32.42389,
+  "source_url": "https://www.openstreetmap.org/node/977597095",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n977597102",
+  "kind": "pub",
+  "name": {
+   "tr": "Local Village Pub",
+   "en": "Local Village Pub",
+   "el": "Local Village Pub"
+  },
+  "access": "partial",
+  "lat": 35.03397,
+  "lon": 32.42462,
+  "source_url": "https://www.openstreetmap.org/node/977597102",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "n984872210",
+  "kind": "restaurant",
+  "name": {
+   "tr": "The Harbour",
+   "en": "The Harbour",
+   "el": "The Harbour"
+  },
+  "access": "partial",
+  "lat": 34.75595,
+  "lon": 32.41133,
+  "source_url": "https://www.openstreetmap.org/node/984872210",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "r17560822",
+  "kind": "hotel",
+  "name": {
+   "tr": "Kokkinos Boutique Hotel",
+   "en": "Kokkinos Boutique Hotel",
+   "el": "Kokkinos Boutique Hotel"
+  },
+  "access": "full",
+  "lat": 35.01315,
+  "lon": 34.05444,
+  "source_url": "https://www.openstreetmap.org/relation/17560822",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "r17934413",
+  "kind": "museum",
+  "name": {
+   "tr": "Archaeological Museum of Larnaca",
+   "en": "Archaeological Museum of Larnaca",
+   "el": "Αρχαιολογικό Μουσείο Επαρχίας Λάρνακας"
+  },
+  "access": "full",
+  "lat": 34.9193,
+  "lon": 33.63342,
+  "source_url": "https://www.openstreetmap.org/relation/17934413",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "r21070370",
+  "kind": "attraction",
+  "name": {
+   "tr": "Ταμασσός",
+   "en": "Tamassos",
+   "el": "Ταμασσός"
+  },
+  "access": "full",
+  "lat": 35.02922,
+  "lon": 33.24397,
+  "source_url": "https://www.openstreetmap.org/relation/21070370",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1002657991",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Σταυρός της Ψώκας",
+   "en": "Stavros Tis Psokas",
+   "el": "Σταυρός της Ψώκας"
+  },
+  "access": "full",
+  "lat": 35.02414,
+  "lon": 32.63077,
+  "source_url": "https://www.openstreetmap.org/way/1002657991",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1006581342",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Σμιγιές",
+   "en": "Σμιγιές",
+   "el": "Σμιγιές"
+  },
+  "access": "full",
+  "lat": 35.02374,
+  "lon": 32.3335,
+  "source_url": "https://www.openstreetmap.org/way/1006581342",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1020647992",
+  "kind": "bar",
+  "name": {
+   "tr": "Clasico All Day Bar",
+   "en": "Clasico All Day Bar",
+   "el": "Clasico All Day Bar"
+  },
+  "access": "full",
+  "lat": 35.15769,
+  "lon": 33.31306,
+  "source_url": "https://www.openstreetmap.org/way/1020647992",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1037349250",
+  "kind": "hotel",
+  "name": {
+   "tr": "Mariela Hotel Apartments",
+   "en": "Mariela Hotel Apartments",
+   "el": "Mariela Hotel Apartments"
+  },
+  "access": "full",
+  "lat": 35.03497,
+  "lon": 32.42853,
+  "source_url": "https://www.openstreetmap.org/way/1037349250",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1044366074",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Πέτρα του Ρωμιού",
+   "en": "Petra tou Romiou",
+   "el": "Πέτρα του Ρωμιού"
+  },
+  "access": "full",
+  "lat": 34.67471,
+  "lon": 32.60601,
+  "source_url": "https://www.openstreetmap.org/way/1044366074",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1044476999",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Λιβάδι του Πασιά",
+   "en": "Meadow of Pasia",
+   "el": "Λιβάδι του Πασιά"
+  },
+  "access": "full",
+  "lat": 34.93527,
+  "lon": 32.89826,
+  "source_url": "https://www.openstreetmap.org/way/1044476999",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1051029951",
+  "kind": "hotel",
+  "name": {
+   "tr": "Asterias beach hotel",
+   "en": "Asterias beach hotel",
+   "el": "Asterias beach hotel"
+  },
+  "access": "full",
+  "lat": 34.9844,
+  "lon": 33.95522,
+  "source_url": "https://www.openstreetmap.org/way/1051029951",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1067149896",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Δάσος Άχνας",
+   "en": "Dasos Achnas",
+   "el": "Δάσος Άχνας"
+  },
+  "access": "full",
+  "lat": 35.02527,
+  "lon": 33.7682,
+  "source_url": "https://www.openstreetmap.org/way/1067149896",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1067201602",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Εκδρομικός Χώρος Άγιου Νίκανδρου",
+   "en": "Agiou Nikandrou Picnic Site",
+   "el": "Εκδρομικός Χώρος Άγιου Νίκανδρου"
+  },
+  "access": "full",
+  "lat": 34.98634,
+  "lon": 33.96209,
+  "source_url": "https://www.openstreetmap.org/way/1067201602",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w107182227",
+  "kind": "hotel",
+  "name": {
+   "tr": "Troodos Hotel",
+   "en": "Troodos Hotel",
+   "el": "Troodos Hotel"
+  },
+  "access": "full",
+  "lat": 34.92202,
+  "lon": 32.88075,
+  "source_url": "https://www.openstreetmap.org/way/107182227",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1072829405",
+  "kind": "guest_house",
+  "name": {
+   "tr": "Misafirhane",
+   "en": "Misafirhane",
+   "el": "Misafirhane"
+  },
+  "access": "full",
+  "lat": 35.24681,
+  "lon": 33.03064,
+  "source_url": "https://www.openstreetmap.org/way/1072829405",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1094967805",
+  "kind": "hotel",
+  "name": {
+   "tr": "Almyra",
+   "en": "Almyra",
+   "el": "Almyra"
+  },
+  "access": "full",
+  "lat": 34.75419,
+  "lon": 32.41901,
+  "source_url": "https://www.openstreetmap.org/way/1094967805",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1095420294",
+  "kind": "beach_resort",
+  "name": {
+   "tr": "Alykes Beach",
+   "en": "Alykes Beach",
+   "el": "Alykes Beach"
+  },
+  "access": "full",
+  "lat": 34.75477,
+  "lon": 32.417,
+  "source_url": "https://www.openstreetmap.org/way/1095420294",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1102929738",
+  "kind": "hotel",
+  "name": {
+   "tr": "Leonardo Plaza Cypria Maris Beach Hotel & Spa",
+   "en": "Leonardo Plaza Cypria Maris Beach Hotel & Spa",
+   "el": "Leonardo Plaza Cypria Maris Beach Hotel & Spa"
+  },
+  "access": "full",
+  "lat": 34.74142,
+  "lon": 32.43144,
+  "source_url": "https://www.openstreetmap.org/way/1102929738",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1102929742",
+  "kind": "hotel",
+  "name": {
+   "tr": "Leonardo Cypria Bay",
+   "en": "Leonardo Cypria Bay",
+   "el": "Leonardo Cypria Bay"
+  },
+  "access": "full",
+  "lat": 34.74094,
+  "lon": 32.43229,
+  "source_url": "https://www.openstreetmap.org/way/1102929742",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104083122",
+  "kind": "hotel",
+  "name": {
+   "tr": "Louis Ledra Beach Hotel",
+   "en": "Louis Ledra Beach Hotel",
+   "el": "Louis Ledra Beach Hotel"
+  },
+  "access": "full",
+  "lat": 34.74212,
+  "lon": 32.43071,
+  "source_url": "https://www.openstreetmap.org/way/1104083122",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104083125",
+  "kind": "hotel",
+  "name": {
+   "tr": "Athena Beach Hotel",
+   "en": "Athena Beach Hotel",
+   "el": "Athena Beach Hotel"
+  },
+  "access": "full",
+  "lat": 34.74332,
+  "lon": 32.42951,
+  "source_url": "https://www.openstreetmap.org/way/1104083125",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104083129",
+  "kind": "hotel",
+  "name": {
+   "tr": "Asminia Suites Hotel",
+   "en": "Asminia Suites Hotel",
+   "el": "Asminia Suites Hotel"
+  },
+  "access": "full",
+  "lat": 34.73896,
+  "lon": 32.43478,
+  "source_url": "https://www.openstreetmap.org/way/1104083129",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104083136",
+  "kind": "hotel",
+  "name": {
+   "tr": "TUI BLUE Pioneer Beach",
+   "en": "TUI BLUE Pioneer Beach",
+   "el": "TUI BLUE Pioneer Beach"
+  },
+  "access": "full",
+  "lat": 34.73836,
+  "lon": 32.43585,
+  "source_url": "https://www.openstreetmap.org/way/1104083136",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104083141",
+  "kind": "hotel",
+  "name": {
+   "tr": "The Ivi Mare",
+   "en": "The Ivi Mare",
+   "el": "The Ivi Mare"
+  },
+  "access": "full",
+  "lat": 34.74029,
+  "lon": 32.43357,
+  "source_url": "https://www.openstreetmap.org/way/1104083141",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1104422611",
+  "kind": "hotel",
+  "name": {
+   "tr": "Aquamare Beach Hotel & Spa",
+   "en": "Aquamare Beach Hotel & Spa",
+   "el": "Aquamare Beach Hotel & Spa"
+  },
+  "access": "full",
+  "lat": 34.73953,
+  "lon": 32.43425,
+  "source_url": "https://www.openstreetmap.org/way/1104422611",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1110136094",
+  "kind": "cafe",
+  "name": {
+   "tr": "Pastane",
+   "en": "Pastane",
+   "el": "Pastane"
+  },
+  "access": "partial",
+  "lat": 35.24799,
+  "lon": 33.02384,
+  "source_url": "https://www.openstreetmap.org/way/1110136094",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1134279761",
+  "kind": "restaurant",
+  "name": {
+   "tr": "La Plage",
+   "en": "La Plage",
+   "el": "La Plage"
+  },
+  "access": "full",
+  "lat": 35.03916,
+  "lon": 32.40345,
+  "source_url": "https://www.openstreetmap.org/way/1134279761",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1149714104",
+  "kind": "ice_cream",
+  "name": {
+   "tr": "Carte D'Or Kiosk",
+   "en": "Carte D'Or Kiosk",
+   "el": "Carte D'Or Kiosk"
+  },
+  "access": "full",
+  "lat": 35.03579,
+  "lon": 34.03836,
+  "source_url": "https://www.openstreetmap.org/way/1149714104",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1160716592",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Solos",
+   "en": "Solos",
+   "el": "Solos"
+  },
+  "access": "partial",
+  "lat": 34.86942,
+  "lon": 32.34912,
+  "source_url": "https://www.openstreetmap.org/way/1160716592",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w116724647",
+  "kind": "museum",
+  "name": {
+   "tr": "Κάστρο Λάρνακας",
+   "en": "Larnaca Castle",
+   "el": "Κάστρο Λάρνακας"
+  },
+  "access": "partial",
+  "lat": 34.91029,
+  "lon": 33.63767,
+  "source_url": "https://www.openstreetmap.org/way/116724647",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1173760444",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Limanaki Fish Restaurant",
+   "en": "Limanaki Fish Restaurant",
+   "el": "Limanaki Fish Restaurant"
+  },
+  "access": "full",
+  "lat": 34.7087,
+  "lon": 33.13333,
+  "source_url": "https://www.openstreetmap.org/way/1173760444",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1181368494",
+  "kind": "museum",
+  "name": {
+   "tr": "Paphos Archaeological Museum",
+   "en": "Paphos Archaeological Museum",
+   "el": "Αρχαιολογικό Μουσείο Πάφου"
+  },
+  "access": "full",
+  "lat": 34.77181,
+  "lon": 32.43033,
+  "source_url": "https://www.openstreetmap.org/way/1181368494",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1185539772",
+  "kind": "cafe",
+  "name": {
+   "tr": "Χρώματα",
+   "en": "Chromata",
+   "el": "Χρώματα"
+  },
+  "access": "full",
+  "lat": 34.78247,
+  "lon": 32.42472,
+  "source_url": "https://www.openstreetmap.org/way/1185539772",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1190536856",
+  "kind": "hotel",
+  "name": {
+   "tr": "St Raphael",
+   "en": "St Raphael",
+   "el": "St Raphael"
+  },
+  "access": "full",
+  "lat": 34.71281,
+  "lon": 33.16735,
+  "source_url": "https://www.openstreetmap.org/way/1190536856",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1213100977",
+  "kind": "hotel",
+  "name": {
+   "tr": "Corfu",
+   "en": "Corfu",
+   "el": "Corfu"
+  },
+  "access": "partial",
+  "lat": 34.98791,
+  "lon": 34.00745,
+  "source_url": "https://www.openstreetmap.org/way/1213100977",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1222263867",
+  "kind": "bar",
+  "name": {
+   "tr": "Nusa",
+   "en": "Nusa",
+   "el": "Nusa"
+  },
+  "access": "partial",
+  "lat": 34.89858,
+  "lon": 33.63878,
+  "source_url": "https://www.openstreetmap.org/way/1222263867",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1257613126",
+  "kind": "hotel",
+  "name": {
+   "tr": "King Jason Paphos",
+   "en": "King Jason Paphos",
+   "el": "King Jason Paphos"
+  },
+  "access": "full",
+  "lat": 34.76202,
+  "lon": 32.42015,
+  "source_url": "https://www.openstreetmap.org/way/1257613126",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1291216333",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pambis Diner",
+   "en": "Pambis Diner",
+   "el": "Pambis Diner"
+  },
+  "access": "full",
+  "lat": 34.75942,
+  "lon": 32.4296,
+  "source_url": "https://www.openstreetmap.org/way/1291216333",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1296288135",
+  "kind": "cafe",
+  "name": {
+   "tr": "Macaw Snack Bar",
+   "en": "Macaw Snack Bar",
+   "el": "Macaw Snack Bar"
+  },
+  "access": "full",
+  "lat": 34.89131,
+  "lon": 32.34194,
+  "source_url": "https://www.openstreetmap.org/way/1296288135",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1296291597",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Flamingo",
+   "en": "Flamingo",
+   "el": "Flamingo"
+  },
+  "access": "full",
+  "lat": 34.89347,
+  "lon": 32.34391,
+  "source_url": "https://www.openstreetmap.org/way/1296291597",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1327943235",
+  "kind": "attraction",
+  "name": {
+   "tr": "Agios Neofytos Cat Park",
+   "en": "Agios Neofytos Cat Park",
+   "el": "Agios Neofytos Cat Park"
+  },
+  "access": "partial",
+  "lat": 34.84348,
+  "lon": 32.44321,
+  "source_url": "https://www.openstreetmap.org/way/1327943235",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1334219605",
+  "kind": "archaeological_site",
+  "name": {
+   "tr": "Kissonerga Mosfilia",
+   "en": "Kissonerga Mosfilia",
+   "el": "Kissonerga Mosfilia"
+  },
+  "access": "partial",
+  "lat": 34.82448,
+  "lon": 32.39608,
+  "source_url": "https://www.openstreetmap.org/way/1334219605",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1346010525",
+  "kind": "hotel",
+  "name": {
+   "tr": "Golden Palms Guest House & Café",
+   "en": "Golden Palms Guest House & Café",
+   "el": "Golden Palms Guest House & Café"
+  },
+  "access": "full",
+  "lat": 35.12436,
+  "lon": 33.94301,
+  "source_url": "https://www.openstreetmap.org/way/1346010525",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1349166297",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Finikas Restaurant",
+   "en": "Finikas Restaurant",
+   "el": "Finikas Restaurant"
+  },
+  "access": "full",
+  "lat": 35.0348,
+  "lon": 32.4237,
+  "source_url": "https://www.openstreetmap.org/way/1349166297",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1366622958",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Αποστόλου Πέτρου και Αγίας Ελένης της Μαρτυρος",
+   "en": "Apostle Peter and St. Helen the Martyr Chapel",
+   "el": "Αποστόλου Πέτρου και Αγίας Ελένης της Μαρτυρος"
+  },
+  "access": "full",
+  "lat": 34.77291,
+  "lon": 32.43531,
+  "source_url": "https://www.openstreetmap.org/way/1366622958",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w13711509",
+  "kind": "hotel",
+  "name": {
+   "tr": "Aloe Hotel",
+   "en": "Aloe Hotel",
+   "el": "Aloe Hotel"
+  },
+  "access": "full",
+  "lat": 34.75137,
+  "lon": 32.42319,
+  "source_url": "https://www.openstreetmap.org/way/13711509",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1393266179",
+  "kind": "hotel",
+  "name": {
+   "tr": "Amavi Hotel",
+   "en": "Amavi Hotel",
+   "el": "Amavi Hotel"
+  },
+  "access": "full",
+  "lat": 34.75093,
+  "lon": 32.42182,
+  "source_url": "https://www.openstreetmap.org/way/1393266179",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1393266180",
+  "kind": "hotel",
+  "name": {
+   "tr": "Alexander the Great",
+   "en": "Alexander the Great",
+   "el": "Alexander the Great"
+  },
+  "access": "full",
+  "lat": 34.75223,
+  "lon": 32.42035,
+  "source_url": "https://www.openstreetmap.org/way/1393266180",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w139497392",
+  "kind": "zoo",
+  "name": {
+   "tr": "Pafos Zoo",
+   "en": "Pafos Zoo",
+   "el": "Pafos Zoo"
+  },
+  "access": "full",
+  "lat": 34.89283,
+  "lon": 32.34188,
+  "source_url": "https://www.openstreetmap.org/way/139497392",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w141465991",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Γεφύρι της Παναγιάς",
+   "en": "Gefyri tis Panagias",
+   "el": "Γεφύρι της Παναγιάς"
+  },
+  "access": "full",
+  "lat": 35.01653,
+  "lon": 33.08277,
+  "source_url": "https://www.openstreetmap.org/way/141465991",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1428937377",
+  "kind": "hotel",
+  "name": {
+   "tr": "Kefalos Damon Hotel Apts",
+   "en": "Kefalos Damon Hotel Apts",
+   "el": "Kefalos Damon Hotel Apts"
+  },
+  "access": "full",
+  "lat": 34.76847,
+  "lon": 32.41137,
+  "source_url": "https://www.openstreetmap.org/way/1428937377",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1442799578",
+  "kind": "chalet",
+  "name": {
+   "tr": "Downtown Villa 2",
+   "en": "Downtown Villa 2",
+   "el": "Downtown Villa 2"
+  },
+  "access": "partial",
+  "lat": 34.75848,
+  "lon": 32.42149,
+  "source_url": "https://www.openstreetmap.org/way/1442799578",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1450413039",
+  "kind": "cafe",
+  "name": {
+   "tr": "Costa",
+   "en": "Costa",
+   "el": "Costa"
+  },
+  "access": "full",
+  "lat": 34.71213,
+  "lon": 32.48906,
+  "source_url": "https://www.openstreetmap.org/way/1450413039",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1451148114",
+  "kind": "cafe",
+  "name": {
+   "tr": "Caffe Ritazza",
+   "en": "Caffe Ritazza",
+   "el": "Caffe Ritazza"
+  },
+  "access": "full",
+  "lat": 34.71236,
+  "lon": 32.48828,
+  "source_url": "https://www.openstreetmap.org/way/1451148114",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w1451171235",
+  "kind": "cafe",
+  "name": {
+   "tr": "Beer garden",
+   "en": "Beer garden",
+   "el": "Beer garden"
+  },
+  "access": "full",
+  "lat": 34.71243,
+  "lon": 32.48784,
+  "source_url": "https://www.openstreetmap.org/way/1451171235",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w166680458",
+  "kind": "museum",
+  "name": {
+   "tr": "Limassol Art Museum",
+   "en": "Limassol Art Museum",
+   "el": "Limassol Art Museum"
+  },
+  "access": "full",
+  "lat": 34.68366,
+  "lon": 33.05774,
+  "source_url": "https://www.openstreetmap.org/way/166680458",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w166955007",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Agios Georgios",
+   "en": "Agios Georgios",
+   "el": "Agios Georgios"
+  },
+  "access": "partial",
+  "lat": 34.90266,
+  "lon": 32.31977,
+  "source_url": "https://www.openstreetmap.org/way/166955007",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w187970388",
+  "kind": "hotel",
+  "name": {
+   "tr": "The Landmark Nicosia",
+   "en": "The Landmark Nicosia",
+   "el": "The Landmark Nicosia"
+  },
+  "access": "full",
+  "lat": 35.15915,
+  "lon": 33.37169,
+  "source_url": "https://www.openstreetmap.org/way/187970388",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w191265197",
+  "kind": "attraction",
+  "name": {
+   "tr": "Agiasmati'nin Gerçek Haç Kilisesi",
+   "en": "Church of the Holy Cross of Agiasmati",
+   "el": "Ιερός Ναός Τιμίου Σταυρού του Αγιασμάτι"
+  },
+  "access": "full",
+  "lat": 34.97908,
+  "lon": 33.04698,
+  "source_url": "https://www.openstreetmap.org/way/191265197",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w204979720",
+  "kind": "hotel",
+  "name": {
+   "tr": "Club Z",
+   "en": "Club Z",
+   "el": "Club Z"
+  },
+  "access": "full",
+  "lat": 35.33579,
+  "lon": 33.32517,
+  "source_url": "https://www.openstreetmap.org/way/204979720",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w20676922",
+  "kind": "museum",
+  "name": {
+   "tr": "Larnaca Municipal Gallery",
+   "en": "Larnaca Municipal Gallery",
+   "el": "Larnaca Municipal Gallery"
+  },
+  "access": "partial",
+  "lat": 34.91691,
+  "lon": 33.63752,
+  "source_url": "https://www.openstreetmap.org/way/20676922",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w217500350",
+  "kind": "attraction",
+  "name": {
+   "tr": "Agora",
+   "en": "Agora",
+   "el": "Agora"
+  },
+  "access": "partial",
+  "lat": 34.76024,
+  "lon": 32.40794,
+  "source_url": "https://www.openstreetmap.org/way/217500350",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w217500352",
+  "kind": "attraction",
+  "name": {
+   "tr": "Roman Odeon",
+   "en": "Roman Odeon",
+   "el": "Roman Odeon"
+  },
+  "access": "partial",
+  "lat": 34.76025,
+  "lon": 32.40714,
+  "source_url": "https://www.openstreetmap.org/way/217500352",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w220722300",
+  "kind": "hotel",
+  "name": {
+   "tr": "Nissi Beach Resort",
+   "en": "Nissi Beach Resort",
+   "el": "Nissi Beach Resort"
+  },
+  "access": "full",
+  "lat": 34.98911,
+  "lon": 33.97234,
+  "source_url": "https://www.openstreetmap.org/way/220722300",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w237571170",
+  "kind": "hotel",
+  "name": {
+   "tr": "Aktea Beach Village",
+   "en": "Aktea Beach Village",
+   "el": "Aktea Beach Village"
+  },
+  "access": "full",
+  "lat": 34.98735,
+  "lon": 33.97483,
+  "source_url": "https://www.openstreetmap.org/way/237571170",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w24689879",
+  "kind": "hotel",
+  "name": {
+   "tr": "Royal Apollonia by Louis Hotels",
+   "en": "Royal Apollonia by Louis Hotels",
+   "el": "Royal Apollonia by Louis Hotels"
+  },
+  "access": "full",
+  "lat": 34.69761,
+  "lon": 33.09529,
+  "source_url": "https://www.openstreetmap.org/way/24689879",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w253959946",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Panagia tou Moutoulla",
+   "en": "Panagia tou Moutoulla",
+   "el": "Panagia tou Moutoulla"
+  },
+  "access": "full",
+  "lat": 34.98265,
+  "lon": 32.82427,
+  "source_url": "https://www.openstreetmap.org/way/253959946",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w253967124",
+  "kind": "attraction",
+  "name": {
+   "tr": "Μονή Αγίου Ιωάννου του Λαμπαδιστού",
+   "en": "Monastery of Saint John Lampadistes",
+   "el": "Μονή Αγίου Ιωάννου του Λαμπαδιστού"
+  },
+  "access": "partial",
+  "lat": 34.99222,
+  "lon": 32.83026,
+  "source_url": "https://www.openstreetmap.org/way/253967124",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w256794379",
+  "kind": "fast_food",
+  "name": {
+   "tr": "Mexico Snack",
+   "en": "Mexico Snack",
+   "el": "Mexico Snack"
+  },
+  "access": "full",
+  "lat": 35.18222,
+  "lon": 33.39468,
+  "source_url": "https://www.openstreetmap.org/way/256794379",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w264920953",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Ορόκλινη",
+   "en": "Oroklini",
+   "el": "Oroklini"
+  },
+  "access": "full",
+  "lat": 34.97971,
+  "lon": 33.64598,
+  "source_url": "https://www.openstreetmap.org/way/264920953",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w26975773",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Agia Kyriaki Chrisopolitissa",
+   "en": "Agia Kyriaki Chrisopolitissa",
+   "el": "Παναγια Κυριακή Χρυσοπολιτισσα"
+  },
+  "access": "full",
+  "lat": 34.75785,
+  "lon": 32.41427,
+  "source_url": "https://www.openstreetmap.org/way/26975773",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w277112283",
+  "kind": "attraction",
+  "name": {
+   "tr": "Παναγία Ποδίθου",
+   "en": "Panagia Podithou",
+   "el": "Παναγία Ποδίθου"
+  },
+  "access": "full",
+  "lat": 35.00365,
+  "lon": 32.89611,
+  "source_url": "https://www.openstreetmap.org/way/277112283",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w277119889",
+  "kind": "attraction",
+  "name": {
+   "tr": "Agios Nikolaos tis Stegis",
+   "en": "Agios Nikolaos tis Stegis",
+   "el": "Agios Nikolaos tis Stegis"
+  },
+  "access": "full",
+  "lat": 34.97727,
+  "lon": 32.88955,
+  "source_url": "https://www.openstreetmap.org/way/277119889",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w277120622",
+  "kind": "attraction",
+  "name": {
+   "tr": "Ιερός Ναός Αρχαγγέλου Μιχαήλ",
+   "en": "Church of Archangelos Michail",
+   "el": "Ιερός Ναός Αρχαγγέλου Μιχαήλ"
+  },
+  "access": "full",
+  "lat": 34.9677,
+  "lon": 32.83143,
+  "source_url": "https://www.openstreetmap.org/way/277120622",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w277283292",
+  "kind": "attraction",
+  "name": {
+   "tr": "Μεταμόρφωσης του Σωτήρος",
+   "en": "Transfiguration of the Saviour Church",
+   "el": "Μεταμόρφωσης του Σωτήρος"
+  },
+  "access": "full",
+  "lat": 34.92179,
+  "lon": 33.09473,
+  "source_url": "https://www.openstreetmap.org/way/277283292",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w277512413",
+  "kind": "attraction",
+  "name": {
+   "tr": "Asinu Kilisesi",
+   "en": "Panagia tis Asinou",
+   "el": "Παναγίας της Ασίνου"
+  },
+  "access": "full",
+  "lat": 35.04627,
+  "lon": 32.97346,
+  "source_url": "https://www.openstreetmap.org/way/277512413",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w291656002",
+  "kind": "hotel",
+  "name": {
+   "tr": "Kefalos Beach Village",
+   "en": "Kefalos Beach Village",
+   "el": "Kefalos Beach Village"
+  },
+  "access": "full",
+  "lat": 34.76957,
+  "lon": 32.40626,
+  "source_url": "https://www.openstreetmap.org/way/291656002",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w298581888",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Polis Herb Garden",
+   "en": "Polis Herb Garden",
+   "el": "Polis Herb Garden"
+  },
+  "access": "full",
+  "lat": 35.03553,
+  "lon": 32.42667,
+  "source_url": "https://www.openstreetmap.org/way/298581888",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w331964706",
+  "kind": "museum",
+  "name": {
+   "tr": "Kıbrıs Müzesi",
+   "en": "Cyprus Museum",
+   "el": "Κυπριακό Μουσείο"
+  },
+  "access": "full",
+  "lat": 35.17173,
+  "lon": 33.35575,
+  "source_url": "https://www.openstreetmap.org/way/331964706",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w332209981",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pirate’s Cove",
+   "en": "Pirate’s Cove",
+   "el": "Pirate’s Cove"
+  },
+  "access": "full",
+  "lat": 34.65195,
+  "lon": 32.97438,
+  "source_url": "https://www.openstreetmap.org/way/332209981",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w397104671",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "ICF Limassol",
+   "en": "ICF Limassol",
+   "el": "ICF Limassol"
+  },
+  "access": "full",
+  "lat": 34.67402,
+  "lon": 33.04021,
+  "source_url": "https://www.openstreetmap.org/way/397104671",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w409021295",
+  "kind": "cafe",
+  "name": {
+   "tr": "The Art Café in Polis",
+   "en": "The Art Café in Polis",
+   "el": "The Art Café in Polis"
+  },
+  "access": "full",
+  "lat": 35.03577,
+  "lon": 32.42299,
+  "source_url": "https://www.openstreetmap.org/way/409021295",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w421803362",
+  "kind": "cafe",
+  "name": {
+   "tr": "EUC Cafeteria",
+   "en": "EUC Cafeteria",
+   "el": "EUC Cafeteria"
+  },
+  "access": "partial",
+  "lat": 35.15939,
+  "lon": 33.33876,
+  "source_url": "https://www.openstreetmap.org/way/421803362",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w442527950",
+  "kind": "hotel",
+  "name": {
+   "tr": "Atlantica Oasis",
+   "en": "Atlantica Oasis",
+   "el": "Atlantica Oasis"
+  },
+  "access": "full",
+  "lat": 34.70113,
+  "lon": 33.09839,
+  "source_url": "https://www.openstreetmap.org/way/442527950",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w485023467",
+  "kind": "bar",
+  "name": {
+   "tr": "Yianna Marie Beach",
+   "en": "Yianna Marie Beach",
+   "el": "Yianna Marie Beach"
+  },
+  "access": "full",
+  "lat": 35.02002,
+  "lon": 34.05079,
+  "source_url": "https://www.openstreetmap.org/way/485023467",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w498584284",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Cyprus Restoran & Kebap House",
+   "en": "Cyprus Restoran & Kebap House",
+   "el": "Cyprus Restoran & Kebap House"
+  },
+  "access": "full",
+  "lat": 35.29521,
+  "lon": 33.27696,
+  "source_url": "https://www.openstreetmap.org/way/498584284",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w513013797",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Herb garden",
+   "en": "Herb garden",
+   "el": "Herb garden"
+  },
+  "access": "full",
+  "lat": 35.03536,
+  "lon": 32.42675,
+  "source_url": "https://www.openstreetmap.org/way/513013797",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w514376432",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Taverna I Parea",
+   "en": "Tavern I Parea",
+   "el": "Taverna I Parea"
+  },
+  "access": "partial",
+  "lat": 35.03429,
+  "lon": 32.42334,
+  "source_url": "https://www.openstreetmap.org/way/514376432",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w515519460",
+  "kind": "park",
+  "name": {
+   "tr": "Sonia's Park",
+   "en": "Sonia's Park",
+   "el": "Πάρκο Σόνιας"
+  },
+  "access": "full",
+  "lat": 34.92753,
+  "lon": 33.63372,
+  "source_url": "https://www.openstreetmap.org/way/515519460",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w515519462",
+  "kind": "park",
+  "name": {
+   "tr": "Sonia's Park",
+   "en": "Sonia's Park",
+   "el": "Πάρκο Σόνιας"
+  },
+  "access": "full",
+  "lat": 34.92826,
+  "lon": 33.63345,
+  "source_url": "https://www.openstreetmap.org/way/515519462",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w541470792",
+  "kind": "bar",
+  "name": {
+   "tr": "Chia",
+   "en": "Chia",
+   "el": "Chia"
+  },
+  "access": "full",
+  "lat": 35.01624,
+  "lon": 34.05158,
+  "source_url": "https://www.openstreetmap.org/way/541470792",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w550505987",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Saint Nicholas Church",
+   "en": "Saint Nicholas Church",
+   "el": "Εκκλησία Αγίου Νικολάου"
+  },
+  "access": "full",
+  "lat": 34.73735,
+  "lon": 32.43558,
+  "source_url": "https://www.openstreetmap.org/way/550505987",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w556876637",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Tasos Mitsopoulos Park",
+   "en": "Tasos Mitsopoulos Park",
+   "el": "Πάρκο Τάσου Μητσόπουλου"
+  },
+  "access": "full",
+  "lat": 34.95524,
+  "lon": 33.6494,
+  "source_url": "https://www.openstreetmap.org/way/556876637",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w5916700",
+  "kind": "beach",
+  "name": {
+   "tr": "Пляж Coral bay",
+   "en": "Coral bay",
+   "el": "Coral bay"
+  },
+  "access": "full",
+  "lat": 34.85393,
+  "lon": 32.36896,
+  "source_url": "https://www.openstreetmap.org/way/5916700",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w601746504",
+  "kind": "cafe",
+  "name": {
+   "tr": "Yellow Lounge",
+   "en": "Yellow Lounge",
+   "el": "Yellow Lounge"
+  },
+  "access": "full",
+  "lat": 34.67364,
+  "lon": 33.04633,
+  "source_url": "https://www.openstreetmap.org/way/601746504",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w603329083",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Pizza Hut",
+   "en": "Pizza Hut",
+   "el": "Pizza Hut"
+  },
+  "access": "full",
+  "lat": 35.15732,
+  "lon": 33.39184,
+  "source_url": "https://www.openstreetmap.org/way/603329083",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w630890652",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Church of Agios Arsenios",
+   "en": "Church of Agios Arsenios",
+   "el": "Church of Agios Arsenios"
+  },
+  "access": "full",
+  "lat": 34.94164,
+  "lon": 32.97057,
+  "source_url": "https://www.openstreetmap.org/way/630890652",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w631238735",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Minas Tavern",
+   "en": "Minas Tavern",
+   "el": "Minas Tavern"
+  },
+  "access": "partial",
+  "lat": 34.75912,
+  "lon": 32.41283,
+  "source_url": "https://www.openstreetmap.org/way/631238735",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w633617694",
+  "kind": "attraction",
+  "name": {
+   "tr": "Τάφος 1",
+   "en": "Tomb 1",
+   "el": "Τάφος 1"
+  },
+  "access": "partial",
+  "lat": 34.77479,
+  "lon": 32.407,
+  "source_url": "https://www.openstreetmap.org/way/633617694",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w640096742",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Apostolos Loucas",
+   "en": "Apostolos Loucas",
+   "el": "Αποστολος Λουκας"
+  },
+  "access": "partial",
+  "lat": 34.70869,
+  "lon": 32.57486,
+  "source_url": "https://www.openstreetmap.org/way/640096742",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w653414434",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Αγία Παρασκευή",
+   "en": "Αγία Παρασκευή",
+   "el": "Αγία Παρασκευή"
+  },
+  "access": "full",
+  "lat": 34.82997,
+  "lon": 33.00951,
+  "source_url": "https://www.openstreetmap.org/way/653414434",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w653414437",
+  "kind": "picnic_site",
+  "name": {
+   "tr": "Κακομάλλης",
+   "en": "Kakomallis",
+   "el": "Κακομάλλης"
+  },
+  "access": "full",
+  "lat": 34.82473,
+  "lon": 33.04144,
+  "source_url": "https://www.openstreetmap.org/way/653414437",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w723187175",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Profitis Ilias",
+   "en": "Profitis Ilias",
+   "el": "Profitis Ilias"
+  },
+  "access": "full",
+  "lat": 35.11654,
+  "lon": 33.21567,
+  "source_url": "https://www.openstreetmap.org/way/723187175",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w75310100",
+  "kind": "hotel",
+  "name": {
+   "tr": "Grand Resort",
+   "en": "Grand Resort",
+   "el": "Grand Resort"
+  },
+  "access": "partial",
+  "lat": 34.71353,
+  "lon": 33.16264,
+  "source_url": "https://www.openstreetmap.org/way/75310100",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w753995233",
+  "kind": "hotel",
+  "name": {
+   "tr": "Radisson Blu Larnaca Beach Resort",
+   "en": "Radisson Larnaca Beach Resort",
+   "el": "Radisson Blu Larnaca Beach Resort"
+  },
+  "access": "full",
+  "lat": 34.96884,
+  "lon": 33.66956,
+  "source_url": "https://www.openstreetmap.org/way/753995233",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w76372145",
+  "kind": "hotel",
+  "name": {
+   "tr": "Nissiana",
+   "en": "Nissiana",
+   "el": "Nissiana"
+  },
+  "access": "full",
+  "lat": 34.99045,
+  "lon": 33.97011,
+  "source_url": "https://www.openstreetmap.org/way/76372145",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w801410795",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Neofytou",
+   "en": "Fitos Souvlaki",
+   "el": "Neofytou"
+  },
+  "access": "full",
+  "lat": 34.92329,
+  "lon": 32.42045,
+  "source_url": "https://www.openstreetmap.org/way/801410795",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w8053618",
+  "kind": "attraction",
+  "name": {
+   "tr": "Υδραγωγείο Καμάρες",
+   "en": "Kamares Aqueduct",
+   "el": "Υδραγωγείο Καμάρες"
+  },
+  "access": "full",
+  "lat": 34.91231,
+  "lon": 33.59886,
+  "source_url": "https://www.openstreetmap.org/way/8053618",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81179295",
+  "kind": "place_of_worship",
+  "name": {
+   "tr": "Agioi Anargyroi",
+   "en": "Agioi Anargyroi",
+   "el": "Agioi Anargyroi"
+  },
+  "access": "partial",
+  "lat": 34.97562,
+  "lon": 34.07623,
+  "source_url": "https://www.openstreetmap.org/way/81179295",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81179347",
+  "kind": "bar",
+  "name": {
+   "tr": "Sfinx",
+   "en": "Sfinx",
+   "el": "Sfinx"
+  },
+  "access": "partial",
+  "lat": 35.01767,
+  "lon": 34.04646,
+  "source_url": "https://www.openstreetmap.org/way/81179347",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81179374",
+  "kind": "hotel",
+  "name": {
+   "tr": "Flora Hotel Apts",
+   "en": "Flora Hotel Apts",
+   "el": "Flora Hotel Apts"
+  },
+  "access": "full",
+  "lat": 35.01744,
+  "lon": 34.04763,
+  "source_url": "https://www.openstreetmap.org/way/81179374",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81256976",
+  "kind": "aquarium",
+  "name": {
+   "tr": "Protaras Ocean Aquarium",
+   "en": "Protaras Ocean Aquarium",
+   "el": "Protaras Ocean Aquarium"
+  },
+  "access": "full",
+  "lat": 35.04768,
+  "lon": 34.01841,
+  "source_url": "https://www.openstreetmap.org/way/81256976",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81309597",
+  "kind": "fast_food",
+  "name": {
+   "tr": "McDonald's",
+   "en": "McDonald's",
+   "el": "McDonald's"
+  },
+  "access": "full",
+  "lat": 35.01797,
+  "lon": 34.0471,
+  "source_url": "https://www.openstreetmap.org/way/81309597",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w81970031",
+  "kind": "hotel",
+  "name": {
+   "tr": "Alion Beach Hotel",
+   "en": "Alion Beach Hotel",
+   "el": "Alion Beach Hotel"
+  },
+  "access": "full",
+  "lat": 34.98486,
+  "lon": 34.01144,
+  "source_url": "https://www.openstreetmap.org/way/81970031",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w82681578",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Anatolia Family Restaurant",
+   "en": "Anatolia Family Restaurant",
+   "el": "Anatolia Family Restaurant"
+  },
+  "access": "full",
+  "lat": 35.01848,
+  "lon": 34.0452,
+  "source_url": "https://www.openstreetmap.org/way/82681578",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w82757382",
+  "kind": "hotel",
+  "name": {
+   "tr": "Tasia Maris Beach Hotel",
+   "en": "Tasia Maris Beach Hotel",
+   "el": "Tasia Maris Beach Hotel"
+  },
+  "access": "full",
+  "lat": 34.98841,
+  "lon": 33.98056,
+  "source_url": "https://www.openstreetmap.org/way/82757382",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w83412200",
+  "kind": "hotel",
+  "name": {
+   "tr": "Amathus Beach Hotel",
+   "en": "Amathus Beach Hotel",
+   "el": "Amathus Beach Hotel"
+  },
+  "access": "full",
+  "lat": 34.70921,
+  "lon": 33.13289,
+  "source_url": "https://www.openstreetmap.org/way/83412200",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w83759365",
+  "kind": "information",
+  "name": {
+   "tr": "Visitor Center",
+   "en": "Visitor Center",
+   "el": "Visitor Center"
+  },
+  "access": "full",
+  "lat": 34.6648,
+  "lon": 32.88889,
+  "source_url": "https://www.openstreetmap.org/way/83759365",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w857485448",
+  "kind": "cafe",
+  "name": {
+   "tr": "Segafredo",
+   "en": "Segafredo",
+   "el": "Segafredo"
+  },
+  "access": "full",
+  "lat": 35.24724,
+  "lon": 33.02255,
+  "source_url": "https://www.openstreetmap.org/way/857485448",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w960093207",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Antasia Beach Club",
+   "en": "Antasia Beach Club",
+   "el": "Antasia Beach Club"
+  },
+  "access": "full",
+  "lat": 34.75004,
+  "lon": 32.42189,
+  "source_url": "https://www.openstreetmap.org/way/960093207",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "id": "w972995125",
+  "kind": "restaurant",
+  "name": {
+   "tr": "Tost Kralı",
+   "en": "Tost Kralı",
+   "el": "Tost Kralı"
+  },
+  "access": "full",
+  "lat": 35.11806,
+  "lon": 33.95567,
+  "source_url": "https://www.openstreetmap.org/way/972995125",
+  "updated_at": "2026-12-29"
+ }
+]
