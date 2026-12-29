@@ -1,0 +1,24 @@
+name: Crossing waiting time / Kapı bekleme süresi / Χρόνος αναμονής
+description: Tell others how long you waited. Your GitHub name stays visible on this issue.
+title: "Crossing report"
+labels: [crossing]
+body:
+  - type: dropdown
+    attributes:
+      label: Crossing / Kapı / Οδόφραγμα
+      options:
+        - "Limnitis / Yeşilırmak (k1)"
+        - "Lefka / Aplıç (k2)"
+        - "Astromeritis / Bostancı (k3)"
+        - "Agios Dometios / Metehan (k4)"
+        - "Ledra Palace (k5)"
+        - "Ledra Street / Lokmacı (k6)"
+        - "Pergamos / Beyarmudu (k7)"
+        - "Strovilia / Akyar (k8)"
+        - "Deryneia / Derinya (k9)"
+    validations: {required: true}
+  - type: input
+    attributes:
+      label: Waiting time in minutes / dakika / λεπτά
+      placeholder: "15"
+    validations: {required: true}

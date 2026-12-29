@@ -1,0 +1,31 @@
+name: Daily data and site
+on:
+  schedule: [{cron: "17 4 * * *"}]
+  workflow_dispatch:
+  push: {branches: [main]}
+permissions: {contents: write, pages: write, id-token: write, issues: read}
+concurrency: {group: daily, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q tests
+      - run: python scraper/collect.py
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+      - run: python scraper/build.py
+      - name: Save the day's data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          git diff --cached --quiet || (git commit -m "Daily data" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: pages
+        uses: actions/deploy-pages@v4

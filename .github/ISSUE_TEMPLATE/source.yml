@@ -1,0 +1,9 @@
+name: New source or correction / Yeni kaynak / Νέα πηγή
+description: Suggest a data source or tell us what is wrong.
+labels: [source]
+body:
+  - type: textarea
+    attributes:
+      label: What and where / Ne ve nerede / Τι και πού
+      description: Please add a link to the source.
+    validations: {required: true}

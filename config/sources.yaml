@@ -1,0 +1,24 @@
+# Every topic needs a north and a south source. tests/ fails if one side is missing.
+weather:
+  provider: https://open-meteo.com/   # free, no key, CC BY 4.0
+  places:
+    - {id: girne, side: north, lat: 35.336, lon: 33.319, name: {tr: Girne, en: Kyrenia, el: Κερύνεια}}
+    - {id: lefkosa-k, side: north, lat: 35.188, lon: 33.362, name: {tr: Lefkoşa (kuzey), en: Nicosia (north), el: Λευκωσία (βόρεια)}}
+    - {id: limasol, side: south, lat: 34.684, lon: 33.037, name: {tr: Limasol, en: Limassol, el: Λεμεσός}}
+    - {id: larnaka, side: south, lat: 34.917, lon: 33.636, name: {tr: Larnaka, en: Larnaca, el: Λάρνακα}}
+rates:
+  url: https://api.frankfurter.dev/v1/latest?base=EUR&symbols=TRY,GBP,USD   # European Central Bank
+events:
+  url: https://wewera.com/ek/takvim.json   # checked by hand; each entry keeps its own source link
+guide:
+  url: https://wewera.com/ek/rehber.json   # © OpenStreetMap contributors, ODbL
+crossings:
+  - {id: k1, tr: Yeşilırmak / Limnitis, en: Limnitis / Yeşilırmak, el: Λιμνίτης / Yeşilırmak}
+  - {id: k2, tr: Aplıç / Lefka, en: Lefka / Aplıç, el: Λεύκα / Aplıç}
+  - {id: k3, tr: Bostancı / Astromeritis, en: Astromeritis / Bostancı, el: Αστρομερίτης / Bostancı}
+  - {id: k4, tr: Metehan / Agios Dometios, en: Agios Dometios / Metehan, el: Άγιος Δομέτιος / Metehan}
+  - {id: k5, tr: Ledra Palace, en: Ledra Palace, el: Λήδρα Πάλας}
+  - {id: k6, tr: Lokmacı / Ledra Street, en: Ledra Street / Lokmacı, el: Οδός Λήδρας / Lokmacı}
+  - {id: k7, tr: Beyarmudu / Pergamos, en: Pergamos / Beyarmudu, el: Πέργαμος / Beyarmudu}
+  - {id: k8, tr: Akyar / Strovilia, en: Strovilia / Akyar, el: Στροβίλια / Akyar}
+  - {id: k9, tr: Derinya / Deryneia, en: Deryneia / Derinya, el: Δερύνεια / Derinya}

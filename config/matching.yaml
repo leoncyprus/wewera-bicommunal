@@ -1,0 +1,16 @@
+# Which northern price is shown next to which southern price. Prices are entered by hand from the linked page.
+# amount is [low, high]; currency TRY or EUR. "unit" must describe both sides fairly, otherwise do not pair them.
+checked: 2026-12-29
+pairs:
+  - id: airport-capital
+    name: {tr: Havalimanından başkente taksi, en: Taxi from the airport to Nicosia, el: Ταξί από το αεροδρόμιο στη Λευκωσία}
+    note: {tr: "Ercan – Lefkoşa: ilan edilen fiyat. Larnaka – Lefkoşa: resmî gündüz tarifesi.", en: "Ercan – Nicosia: advertised price. Larnaca – Nicosia: official day fare.", el: "Ερτζάν – Λευκωσία: δημοσιευμένη τιμή. Λάρνακα – Λευκωσία: επίσημη ημερήσια τιμή."}
+    north: {amount: [2000, 3560], currency: TRY, source: https://www.ercantaksi.com/taksi-ucretleri.html}
+    south: {amount: [50, 50], currency: EUR, source: https://smartcyprus.taxi/el/price-list/}
+  - id: grill
+    name: {tr: Kebap ya da et mezesi, en: Kebab or meat meze, el: Κεμπάπ ή μεζές κρέατος}
+    note: {tr: "Kuzey: bir porsiyon kebap. Güney: kişi başı et mezesi, daha çok tabak.", en: "North: one kebab portion. South: meat meze per person, which is more dishes.", el: "Βόρεια: μερίδα κεμπάπ. Νότια: μεζές το άτομο, με περισσότερα πιάτα."}
+    north: {amount: [875, 875], currency: TRY, source: https://www.kiprarent.com/rehber/kibris-restoran-fiyatlari/}
+    south: {amount: [18, 35], currency: EUR, source: https://sunsetweekly.com/eating-in-cyprus-2026-insider-tips/}
+missing:
+  - {tr: "Araç kiralama: kuzey için güvenilir ortalama bulunamadı.", en: "Car hire: no reliable average found for the north.", el: "Ενοικίαση αυτοκινήτου: δεν βρέθηκε αξιόπιστος μέσος όρος για τα βόρεια."}

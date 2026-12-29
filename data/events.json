@@ -1,0 +1,201 @@
+[
+ {
+  "d": "2027-01-02",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Rober Hatemo konseri",
+   "Rober Hatemo concert",
+   "Συναυλία Rober Hatemo"
+  ],
+  "yer": [
+   "Gazimağusa",
+   "Famagusta",
+   "Αμμόχωστος"
+  ],
+  "saat": "22:00",
+  "src": "https://www.gisekibris.com/"
+ },
+ {
+  "d": "2027-01-09",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Fındıkkıran Müzikali",
+   "The Nutcracker musical",
+   "Μιούζικαλ «Καρυοθραύστης»"
+  ],
+  "yer": [
+   "Girne",
+   "Kyrenia",
+   "Κερύνεια"
+  ],
+  "saat": "14:00",
+  "src": "https://www.gisekibris.com/"
+ },
+ {
+  "d": "2027-01-10",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Fındıkkıran Müzikali",
+   "The Nutcracker musical",
+   "Μιούζικαλ «Καρυοθραύστης»"
+  ],
+  "yer": [
+   "Lefkoşa",
+   "Nicosia",
+   "Λευκωσία"
+  ],
+  "saat": "14:00",
+  "src": "https://www.gisekibris.com/"
+ },
+ {
+  "d": "2027-01-17",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Larnaka yol koşusu",
+   "Larnaca road race",
+   "Αγώνας δρόμου Λάρνακας"
+  ],
+  "yer": [
+   "Larnaka",
+   "Larnaca",
+   "Λάρνακα"
+  ],
+  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+ },
+ {
+  "d": "2027-01-24",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Lefkoşa Maratonu",
+   "Nicosia Marathon",
+   "Μαραθώνιος Λευκωσίας"
+  ],
+  "yer": [
+   "Lefkoşa",
+   "Nicosia",
+   "Λευκωσία"
+  ],
+  "src": "https://www.ahotu.com/tr/takvim/kosu/kibris"
+ },
+ {
+  "d": "2027-01-29",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Candle of Love konseri",
+   "Candle of Love concert",
+   "Συναυλία Candle of Love"
+  ],
+  "yer": [
+   "Lefkoşa",
+   "Nicosia",
+   "Λευκωσία"
+  ],
+  "saat": "20:00",
+  "src": "https://www.gisekibris.com/"
+ },
+ {
+  "d": "2027-01-30",
+  "to": "2027-01-31",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Paw Patrol çocuk gösterisi",
+   "Paw Patrol children's show",
+   "Παιδική παράσταση Paw Patrol"
+  ],
+  "yer": [
+   "Lefkoşa",
+   "Nicosia",
+   "Λευκωσία"
+  ],
+  "src": "https://www.gisekibris.com/"
+ },
+ {
+  "d": "2027-02-21",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Strovolos yol koşusu",
+   "Strovolos road race",
+   "Αγώνας δρόμου Στροβόλου"
+  ],
+  "yer": [
+   "Strovolos",
+   "Strovolos",
+   "Στρόβολος"
+  ],
+  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+ },
+ {
+  "d": "2027-02-27",
+  "to": "2027-02-28",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Kıbrıs Maratonu, Baf",
+   "Cyprus Marathon, Paphos",
+   "Μαραθώνιος Κύπρου, Πάφος"
+  ],
+  "yer": [
+   "Baf",
+   "Paphos",
+   "Πάφος"
+  ],
+  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+ },
+ {
+  "d": "2027-03-04",
+  "to": "2027-03-14",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Limasol Karnavalı, büyük geçit 14 Mart",
+   "Limassol Carnival, grand parade 14 March",
+   "Καρναβάλι Λεμεσού, μεγάλη παρέλαση 14 Μαρτίου"
+  ],
+  "yer": [
+   "Limasol",
+   "Limassol",
+   "Λεμεσός"
+  ],
+  "src": "https://www.limassoltourism.com/events/carnival-2026/"
+ },
+ {
+  "d": "2027-03-14",
+  "side": "n",
+  "kind": "e",
+  "t": [
+   "Tatlısu Ot Kültürü Festivali",
+   "Tatlısu Herb Culture Festival",
+   "Φεστιβάλ βοτάνων Τατλισού"
+  ],
+  "yer": [
+   "Tatlısu",
+   "Tatlısu (Akanthou)",
+   "Ακανθού"
+  ],
+  "src": "https://ktbb.org/en/festivals"
+ },
+ {
+  "d": "2027-03-28",
+  "side": "s",
+  "kind": "e",
+  "t": [
+   "Otizm için Yarı Maraton",
+   "Run for Autism Half Marathon",
+   "Ημιμαραθώνιος για τον Αυτισμό"
+  ],
+  "yer": [
+   "Ayia Napa",
+   "Ayia Napa",
+   "Αγία Νάπα"
+  ],
+  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+ }
+]

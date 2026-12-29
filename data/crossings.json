@@ -1,0 +1,59 @@
+{
+ "places": [
+  {
+   "id": "k1",
+   "tr": "Yeşilırmak / Limnitis",
+   "en": "Limnitis / Yeşilırmak",
+   "el": "Λιμνίτης / Yeşilırmak"
+  },
+  {
+   "id": "k2",
+   "tr": "Aplıç / Lefka",
+   "en": "Lefka / Aplıç",
+   "el": "Λεύκα / Aplıç"
+  },
+  {
+   "id": "k3",
+   "tr": "Bostancı / Astromeritis",
+   "en": "Astromeritis / Bostancı",
+   "el": "Αστρομερίτης / Bostancı"
+  },
+  {
+   "id": "k4",
+   "tr": "Metehan / Agios Dometios",
+   "en": "Agios Dometios / Metehan",
+   "el": "Άγιος Δομέτιος / Metehan"
+  },
+  {
+   "id": "k5",
+   "tr": "Ledra Palace",
+   "en": "Ledra Palace",
+   "el": "Λήδρα Πάλας"
+  },
+  {
+   "id": "k6",
+   "tr": "Lokmacı / Ledra Street",
+   "en": "Ledra Street / Lokmacı",
+   "el": "Οδός Λήδρας / Lokmacı"
+  },
+  {
+   "id": "k7",
+   "tr": "Beyarmudu / Pergamos",
+   "en": "Pergamos / Beyarmudu",
+   "el": "Πέργαμος / Beyarmudu"
+  },
+  {
+   "id": "k8",
+   "tr": "Akyar / Strovilia",
+   "en": "Strovilia / Akyar",
+   "el": "Στροβίλια / Akyar"
+  },
+  {
+   "id": "k9",
+   "tr": "Derinya / Deryneia",
+   "en": "Deryneia / Derinya",
+   "el": "Δερύνεια / Derinya"
+  }
+ ],
+ "reports": []
+}
