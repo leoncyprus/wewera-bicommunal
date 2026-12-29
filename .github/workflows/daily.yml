@@ -11,6 +11,7 @@ jobs:
     environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}   # a re-run must start from the newest data
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt pytest
