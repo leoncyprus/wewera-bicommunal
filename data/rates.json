@@ -8,5 +8,5 @@
   "USD": 1.0677
  },
  "source_url": "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=TRY,GBP,USD",
- "updated_at": "2026-12-29T11:20Z"
+ "updated_at": "2026-12-29T11:23Z"
 }
