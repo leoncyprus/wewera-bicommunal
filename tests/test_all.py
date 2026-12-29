@@ -55,7 +55,7 @@ def test_wording():
 
 def test_weekly_shows_both_sides():
     import weekly
-    n = lambda s, i: {"side": s, "published_at": f"2027-01-0{i}", "title": "Good news"}
+    n = lambda s, i: {"side": s, "published_at": f"2027-01-0{i}", "title": "Good news", "source_url": "https://example.com/a"}
     assert {x["side"] for x in weekly.pick_news([n("north", 1), n("north", 2), n("north", 3), n("south", 1)], 1)} == {"north", "south"}
     e = lambda s, d: {"side": s, "date": d, "end": None}
     got, few = weekly.pick_events([e("north", "2027-01-05"), e("north", "2027-01-06"), e("north", "2027-01-07"), e("south", "2027-01-20")], "2027-01-04", "2027-01-10")
