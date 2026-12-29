@@ -5,7 +5,7 @@
 ## Ειδήσεις
 
 - [Sıla Usar İncirli, Başbakanlık görevini devraldı](https://www.gundemkibris.com/sila-usar-incirli-basbakanlik-gorevini-devraldi) (Gündem Kıbrıs, Βόρεια)
-- [US Attack on Cuba Puts Trump's Business Connections Under Scrutiny](https://en.politis.com.cy/news/world/1090468/us-attack-on-cuba-puts-trumps-business-connections-under-scrutiny) (Politis, Νότια)
+- [Pensioners’ choir brings festive cheer to the elderly](https://cyprus-mail.com/2026/12/29/pensioners-choir-brings-festive-cheer-to-the-elderly) (Cyprus Mail, Νότια)
 - [Yeni kabine Meclis'e sunuldu](https://www.yeniduzen.com/yeni-kabine-meclise-sunuldu-203252h.htm) (Yenidüzen, Βόρεια)
 
 _Οι τίτλοι είναι στη γλώσσα κάθε εφημερίδας._

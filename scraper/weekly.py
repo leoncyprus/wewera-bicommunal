@@ -22,7 +22,7 @@ md = lambda s: s.replace("[", "(").replace("]", ")").replace("<", "‹").replace
 SKIP = re.compile(r"^[\"'“‘«]|öldü|ölüm|ölen|ceset|cinayet|yaralı|tutukl|suçla|kaza|dava|mahkeme|dead|death|dies|died|killed|murder|post-mortem|arrest|remand|crash|jail|court|rape|abuse|νεκρ|θάνατ|δολοφον|σύλληψ|συνελήφθ|τροχαί|δικαστ", re.I)
 
 def pick_news(news, week):
-    by = {s: sorted((n for n in news if n["side"] == s and not SKIP.search(n["title"])), key=lambda n: n["published_at"], reverse=True) for s in ("north", "south")}
+    by = {s: sorted((n for n in news if n["side"] == s and not SKIP.search(n["title"]) and not re.search(r"/(world|dunya|international|kosmos|sports?|spor)/", n["source_url"])), key=lambda n: n["published_at"], reverse=True) for s in ("north", "south")}
     order = ["north", "south", "north" if week % 2 else "south"]             # the third headline changes side every week
     return [by[s].pop(0) for s in order if by[s]]
 
