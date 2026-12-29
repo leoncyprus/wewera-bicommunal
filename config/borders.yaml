@@ -1,0 +1,19 @@
+# The nine crossing points. Same fields for all of them. hours: null means we found no reliable source, so ask before going.
+updated_at: 2026-12-29
+source_url: https://visitcyprus365.com/travel-guides/cyprus-green-line-crossing-guide
+borders:
+  - {id: k1, name_north: Yeşilırmak, name_south: Limnitis, name_el: Λιμνίτης, lat: 35.1663, lon: 32.7337, on_foot: true, by_car: true, non_eu_restricted: false, hours_reported: null}
+  - {id: k2, name_north: Aplıç, name_south: Lefka (Aplıç), name_el: Λεύκα (Απλίκι), lat: 35.0868, lon: 32.847, on_foot: true, by_car: true, non_eu_restricted: false, hours_reported: null}
+  - {id: k3, name_north: Bostancı, name_south: Astromeritis, name_el: Αστρομερίτης, lat: 35.1545, lon: 33.0135, on_foot: true, by_car: true, non_eu_restricted: false, hours_reported: "24h"}
+  - {id: k4, name_north: Metehan, name_south: Agios Dometios, name_el: Άγιος Δομέτιος, lat: 35.1757, lon: 33.3246, on_foot: true, by_car: true, non_eu_restricted: false, hours_reported: "24h"}
+  - {id: k5, name_north: Ledra Palace, name_south: Ledra Palace, name_el: Λήδρα Πάλας, lat: 35.1796, lon: 33.3558, on_foot: true, by_car: false, non_eu_restricted: false, hours_reported: "24h"}
+  - {id: k6, name_north: Lokmacı, name_south: Ledra Street, name_el: Οδός Λήδρας, lat: 35.175, lon: 33.3614, on_foot: true, by_car: false, non_eu_restricted: false, hours_reported: "24h"}
+  - {id: k7, name_north: Beyarmudu, name_south: Pergamos, name_el: Πέργαμος, lat: 35.042, lon: 33.706, on_foot: true, by_car: true, non_eu_restricted: true, hours_reported: null}
+  - {id: k8, name_north: Akyar, name_south: Strovilia, name_el: Στροβίλια, lat: 35.0823, lon: 33.913, on_foot: true, by_car: true, non_eu_restricted: true, hours_reported: null}
+  - {id: k9, name_north: Derinya, name_south: Deryneia, name_el: Δερύνεια, lat: 35.0706, lon: 33.956, on_foot: true, by_car: true, non_eu_restricted: false, hours_reported: "07:00-23:00 or 24h, sources disagree"}
+rules:
+  - {tr: "AB yurttaşları kimlik ya da pasaportla, diğerleri pasaportla geçer.", en: "EU citizens cross with an ID card or passport, everyone else with a passport.", el: "Οι πολίτες της ΕΕ περνούν με ταυτότητα ή διαβατήριο, οι υπόλοιποι με διαβατήριο."}
+  - {tr: "Arabayla geçerken kapıda ayrıca trafik sigortası alınır.", en: "With a car you buy separate insurance at the crossing.", el: "Με αυτοκίνητο αγοράζετε ξεχωριστή ασφάλεια στο σημείο διέλευσης."}
+planned:   # agreed by the two leaders on 9 November 2026; we have not confirmed that they are open
+  - {name_north: Akıncılar, name_south: Lympia, source_url: "https://uncyprustalks.unmissions.org/en/press-releases/un-press-statement-09112026"}
+  - {name_north: Gemikonağı, name_south: Kampos, source_url: "https://uncyprustalks.unmissions.org/en/press-releases/un-press-statement-09112026"}

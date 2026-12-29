@@ -1,201 +1,856 @@
 [
  {
-  "d": "2027-01-02",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Rober Hatemo konseri",
-   "Rober Hatemo concert",
-   "Συναυλία Rober Hatemo"
-  ],
-  "yer": [
-   "Gazimağusa",
-   "Famagusta",
-   "Αμμόχωστος"
-  ],
-  "saat": "22:00",
-  "src": "https://www.gisekibris.com/"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Yayıncılık ve Telekomünikasyon",
+   "en": "Broadcasting and Telecommunications",
+   "el": "Ραδιοτηλεόραση και Τηλεπικοινωνίες"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-09",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Fındıkkıran Müzikali",
-   "The Nutcracker musical",
-   "Μιούζικαλ «Καρυοθραύστης»"
-  ],
-  "yer": [
-   "Girne",
-   "Kyrenia",
-   "Κερύνεια"
-  ],
-  "saat": "14:00",
-  "src": "https://www.gisekibris.com/"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Suç ve Suça İlişkin Konular",
+   "en": "Crime and Criminal Matters",
+   "el": "Έγκλημα και Εγκληματικά Θέματα"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-10",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Fındıkkıran Müzikali",
-   "The Nutcracker musical",
-   "Μιούζικαλ «Καρυοθραύστης»"
-  ],
-  "yer": [
-   "Lefkoşa",
-   "Nicosia",
-   "Λευκωσία"
-  ],
-  "saat": "14:00",
-  "src": "https://www.gisekibris.com/"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Kriz Yönetimi",
+   "en": "Crisis Management",
+   "el": "Διαχείριση Κρίσεων"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-17",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Larnaka yol koşusu",
-   "Larnaca road race",
-   "Αγώνας δρόμου Λάρνακας"
-  ],
-  "yer": [
-   "Larnaka",
-   "Larnaca",
-   "Λάρνακα"
-  ],
-  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Geçiş Kapıları",
+   "en": "Crossings",
+   "el": "Σημεία Διέλευσης"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-24",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Lefkoşa Maratonu",
-   "Nicosia Marathon",
-   "Μαραθώνιος Λευκωσίας"
-  ],
-  "yer": [
-   "Lefkoşa",
-   "Nicosia",
-   "Λευκωσία"
-  ],
-  "src": "https://www.ahotu.com/tr/takvim/kosu/kibris"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Ekonomik ve Ticari Konular",
+   "en": "Economic and Commercial Matters",
+   "el": "Οικονομικά και Εμπορικά Θέματα"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-29",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Candle of Love konseri",
-   "Candle of Love concert",
-   "Συναυλία Candle of Love"
-  ],
-  "yer": [
-   "Lefkoşa",
-   "Nicosia",
-   "Λευκωσία"
-  ],
-  "saat": "20:00",
-  "src": "https://www.gisekibris.com/"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Eğitim",
+   "en": "Education",
+   "el": "Παιδεία"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-01-30",
-  "to": "2027-01-31",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Paw Patrol çocuk gösterisi",
-   "Paw Patrol children's show",
-   "Παιδική παράσταση Paw Patrol"
-  ],
-  "yer": [
-   "Lefkoşa",
-   "Nicosia",
-   "Λευκωσία"
-  ],
-  "src": "https://www.gisekibris.com/"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Çevre",
+   "en": "Environment",
+   "el": "Περιβάλλον"
+  },
+  "side": "both",
+  "date": null,
+  "end": null,
+  "title": null,
+  "note": "No dated public event found on 29 December 2026",
+  "source_url": "https://uncyprustalks.unmissions.org/technical-committees-0",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-02-21",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Strovolos yol koşusu",
-   "Strovolos road race",
-   "Αγώνας δρόμου Στροβόλου"
-  ],
-  "yer": [
-   "Strovolos",
-   "Strovolos",
-   "Στρόβολος"
-  ],
-  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Kültür",
+   "en": "Culture",
+   "el": "Πολιτισμός"
+  },
+  "side": "both",
+  "date": "2026-01-09",
+  "end": null,
+  "title": {
+   "tr": "Through Ordinary Eyes fotoğraf sergisi, Lokmacı kapısı",
+   "en": "Through Ordinary Eyes photo exhibition, Ledra Street crossing",
+   "el": "Έκθεση φωτογραφίας Through Ordinary Eyes, οδός Λήδρας"
+  },
+  "source_url": "https://www.tcculturecyprus.com/events/",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-02-27",
-  "to": "2027-02-28",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Kıbrıs Maratonu, Baf",
-   "Cyprus Marathon, Paphos",
-   "Μαραθώνιος Κύπρου, Πάφος"
-  ],
-  "yer": [
-   "Baf",
-   "Paphos",
-   "Πάφος"
-  ],
-  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Toplumsal Cinsiyet Eşitliği",
+   "en": "Gender Equality",
+   "el": "Ισότητα των Φύλων"
+  },
+  "side": "both",
+  "date": "2026-03-27",
+  "end": null,
+  "title": {
+   "tr": "Kıbrıs Kadınları İki Toplumlu Koalisyonu ile toplantı",
+   "en": "Meeting with the Cyprus Women Bicommunal Coalition",
+   "el": "Συνάντηση με το Cyprus Women Bicommunal Coalition"
+  },
+  "source_url": "https://uncyprustalks.unmissions.org/en/news/technical-committee-gender-equality-met-cyprus-women-bicommunal-coalition",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-03-04",
-  "to": "2027-03-14",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Limasol Karnavalı, büyük geçit 14 Mart",
-   "Limassol Carnival, grand parade 14 March",
-   "Καρναβάλι Λεμεσού, μεγάλη παρέλαση 14 Μαρτίου"
-  ],
-  "yer": [
-   "Limasol",
-   "Limassol",
-   "Λεμεσός"
-  ],
-  "src": "https://www.limassoltourism.com/events/carnival-2026/"
+  "type": "bicommunal",
+  "side": "both",
+  "date": "2026-10-02",
+  "end": "2026-10-04",
+  "title": {
+   "tr": "Buffer Fringe Sahne Sanatları Festivali",
+   "en": "Buffer Fringe Performing Arts Festival",
+   "el": "Φεστιβάλ Buffer Fringe"
+  },
+  "place": {
+   "tr": "Nicosia",
+   "en": "Nicosia",
+   "el": "Nicosia"
+  },
+  "source_url": "https://www.home4cooperation.info/product/bff2026/",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-03-14",
-  "side": "n",
-  "kind": "e",
-  "t": [
-   "Tatlısu Ot Kültürü Festivali",
-   "Tatlısu Herb Culture Festival",
-   "Φεστιβάλ βοτάνων Τατλισού"
-  ],
-  "yer": [
-   "Tatlısu",
-   "Tatlısu (Akanthou)",
-   "Ακανθού"
-  ],
-  "src": "https://ktbb.org/en/festivals"
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Sağlık",
+   "en": "Health",
+   "el": "Υγεία"
+  },
+  "side": "both",
+  "date": "2026-10-12",
+  "end": null,
+  "title": {
+   "tr": "Kızamık salgını tatbikatı, iki toplumdan 18 uzman",
+   "en": "Measles outbreak exercise with 18 experts from both communities",
+   "el": "Άσκηση για επιδημία ιλαράς με 18 ειδικούς από τις δύο κοινότητες"
+  },
+  "source_url": "https://uncyprustalks.unmissions.org/en/amplifying-youth-voices-establishment-technical-committee-youth-cyprus",
+  "updated_at": "2026-12-29"
  },
  {
-  "d": "2027-03-28",
-  "side": "s",
-  "kind": "e",
-  "t": [
-   "Otizm için Yarı Maraton",
-   "Run for Autism Half Marathon",
-   "Ημιμαραθώνιος για τον Αυτισμό"
-  ],
-  "yer": [
-   "Ayia Napa",
-   "Ayia Napa",
-   "Αγία Νάπα"
-  ],
-  "src": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf"
+  "type": "bicommunal",
+  "side": "both",
+  "date": "2026-10-17",
+  "end": null,
+  "title": {
+   "tr": "Pile festivali",
+   "en": "Pyla festival",
+   "el": "Φεστιβάλ Πύλας"
+  },
+  "place": {
+   "tr": "Pyla / Pile",
+   "en": "Pyla / Pile",
+   "el": "Pyla / Pile"
+  },
+  "source_url": "https://uncyprustalks.unmissions.org/en/node/137030",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "technical_committee",
+  "committee": {
+   "tr": "İnsani Konular",
+   "en": "Humanitarian Affairs",
+   "el": "Ανθρωπιστικά Θέματα"
+  },
+  "side": "both",
+  "date": "2026-11-07",
+  "end": null,
+  "title": {
+   "tr": "Engellilik ve katılım üzerine iki toplumlu forum",
+   "en": "Bicommunal forum on disability and inclusion",
+   "el": "Δικοινοτικό φόρουμ για την αναπηρία και την ένταξη"
+  },
+  "source_url": "https://uncyprustalks.unmissions.org/en/news/technical-committee-on-youth-brings-young-people-and-experts-together-for",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Kültürel Miras",
+   "en": "Cultural Heritage",
+   "el": "Πολιτιστική Κληρονομιά"
+  },
+  "side": "both",
+  "date": "2026-11-27",
+  "end": "2026-11-30",
+  "title": {
+   "tr": "Heritage Reimagined sergisi, Pallouriotissa eski pazarı",
+   "en": "Heritage Reimagined exhibition, Old Market of Pallouriotissa",
+   "el": "Έκθεση Heritage Reimagined, Παλιά Αγορά Παλλουριώτισσας"
+  },
+  "source_url": "https://en.politis.com.cy/culture/agenda/1072402/cyprus-shared-cultural-heritage-through-the-works-of-more-than-45-artists",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "bicommunal",
+  "side": "both",
+  "date": "2026-12-05",
+  "end": "2026-12-06",
+  "title": {
+   "tr": "M' Akous? Beni Duyan?",
+   "en": "M' Akous? Beni Duyan?",
+   "el": "Μ' ακούς; Beni Duyan?"
+  },
+  "place": {
+   "tr": "Nicosia",
+   "en": "Nicosia",
+   "el": "Nicosia"
+  },
+  "source_url": "https://www.home4cooperation.info/product/m-akous-beni-duyan/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "bicommunal",
+  "side": "both",
+  "date": "2026-12-10",
+  "end": null,
+  "title": {
+   "tr": "Köprü olarak dil: iki dillilik söyleşisi",
+   "en": "Language as a Bridge: a talk on bilingualism",
+   "el": "Η γλώσσα ως γέφυρα: συζήτηση για τη διγλωσσία"
+  },
+  "place": {
+   "tr": "Home for Cooperation",
+   "en": "Home for Cooperation",
+   "el": "Home for Cooperation"
+  },
+  "source_url": "https://www.home4cooperation.info/product/language-as-a-bridge-an-open-discussion-on-bilingualism/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "bicommunal",
+  "side": "both",
+  "date": "2026-12-12",
+  "end": null,
+  "title": {
+   "tr": "Lefkoşa yürüyüşü: şehrin hikâyeleri",
+   "en": "Nicosia Walk: Stories of the City",
+   "el": "Περίπατος στη Λευκωσία: ιστορίες της πόλης"
+  },
+  "place": {
+   "tr": "Home for Cooperation",
+   "en": "Home for Cooperation",
+   "el": "Home for Cooperation"
+  },
+  "source_url": "https://www.home4cooperation.info/product/nicosia-walk-stories-of-the-city/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "technical_committee",
+  "committee": {
+   "tr": "Gençlik",
+   "en": "Youth",
+   "el": "Νεολαία"
+  },
+  "side": "both",
+  "date": "2026-12-21",
+  "end": null,
+  "title": {
+   "tr": "Viyana'da çalışma kampı",
+   "en": "Retreat in Vienna",
+   "el": "Συνάντηση εργασίας στη Βιέννη"
+  },
+  "source_url": "https://uncyprustalks.unmissions.org/en",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-01-02",
+  "end": null,
+  "time": "22:00",
+  "title": {
+   "tr": "Rober Hatemo konseri",
+   "en": "Rober Hatemo concert",
+   "el": "Συναυλία Rober Hatemo"
+  },
+  "place": {
+   "tr": "Gazimağusa",
+   "en": "Famagusta",
+   "el": "Αμμόχωστος"
+  },
+  "source_url": "https://www.gisekibris.com/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-01-09",
+  "end": null,
+  "time": "14:00",
+  "title": {
+   "tr": "Fındıkkıran Müzikali",
+   "en": "The Nutcracker musical",
+   "el": "Μιούζικαλ «Καρυοθραύστης»"
+  },
+  "place": {
+   "tr": "Girne",
+   "en": "Kyrenia",
+   "el": "Κερύνεια"
+  },
+  "source_url": "https://www.gisekibris.com/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-01-10",
+  "end": null,
+  "time": "14:00",
+  "title": {
+   "tr": "Fındıkkıran Müzikali",
+   "en": "The Nutcracker musical",
+   "el": "Μιούζικαλ «Καρυοθραύστης»"
+  },
+  "place": {
+   "tr": "Lefkoşa",
+   "en": "Nicosia",
+   "el": "Λευκωσία"
+  },
+  "source_url": "https://www.gisekibris.com/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-01-17",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Larnaka yol koşusu",
+   "en": "Larnaca road race",
+   "el": "Αγώνας δρόμου Λάρνακας"
+  },
+  "place": {
+   "tr": "Larnaka",
+   "en": "Larnaca",
+   "el": "Λάρνακα"
+  },
+  "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-01-24",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Lefkoşa Maratonu",
+   "en": "Nicosia Marathon",
+   "el": "Μαραθώνιος Λευκωσίας"
+  },
+  "place": {
+   "tr": "Lefkoşa",
+   "en": "Nicosia",
+   "el": "Λευκωσία"
+  },
+  "source_url": "https://www.ahotu.com/tr/takvim/kosu/kibris",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-01-29",
+  "end": null,
+  "time": "20:00",
+  "title": {
+   "tr": "Candle of Love konseri",
+   "en": "Candle of Love concert",
+   "el": "Συναυλία Candle of Love"
+  },
+  "place": {
+   "tr": "Lefkoşa",
+   "en": "Nicosia",
+   "el": "Λευκωσία"
+  },
+  "source_url": "https://www.gisekibris.com/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-01-30",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Paw Patrol çocuk gösterisi",
+   "en": "Paw Patrol children's show",
+   "el": "Παιδική παράσταση Paw Patrol"
+  },
+  "place": {
+   "tr": "Lefkoşa",
+   "en": "Nicosia",
+   "el": "Λευκωσία"
+  },
+  "source_url": "https://www.gisekibris.com/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-02-21",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Strovolos yol koşusu",
+   "en": "Strovolos road race",
+   "el": "Αγώνας δρόμου Στροβόλου"
+  },
+  "place": {
+   "tr": "Strovolos",
+   "en": "Strovolos",
+   "el": "Στρόβολος"
+  },
+  "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-02-27",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Kıbrıs Maratonu, Baf",
+   "en": "Cyprus Marathon, Paphos",
+   "el": "Μαραθώνιος Κύπρου, Πάφος"
+  },
+  "place": {
+   "tr": "Baf",
+   "en": "Paphos",
+   "el": "Πάφος"
+  },
+  "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-03-04",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Limasol Karnavalı, büyük geçit 14 Mart",
+   "en": "Limassol Carnival, grand parade 14 March",
+   "el": "Καρναβάλι Λεμεσού, μεγάλη παρέλαση 14 Μαρτίου"
+  },
+  "place": {
+   "tr": "Limasol",
+   "en": "Limassol",
+   "el": "Λεμεσός"
+  },
+  "source_url": "https://www.limassoltourism.com/events/carnival-2026/",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-03-14",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Tatlısu Ot Kültürü Festivali",
+   "en": "Tatlısu Herb Culture Festival",
+   "el": "Φεστιβάλ βοτάνων Τατλισού"
+  },
+  "place": {
+   "tr": "Tatlısu",
+   "en": "Tatlısu (Akanthou)",
+   "el": "Ακανθού"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-03-21",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Avtepe Medoş Lalesi Festivali",
+   "en": "Avtepe Medosh Tulip Festival",
+   "el": "Φεστιβάλ τουλίπας Αβτεπέ"
+  },
+  "place": {
+   "tr": "Avtepe, Karpaz",
+   "en": "Avtepe, Karpaz",
+   "el": "Άγιος Συμεών, Καρπασία"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-03-28",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Otizm için Yarı Maraton",
+   "en": "Run for Autism Half Marathon",
+   "el": "Ημιμαραθώνιος για τον Αυτισμό"
+  },
+  "place": {
+   "tr": "Ayia Napa",
+   "en": "Ayia Napa",
+   "el": "Αγία Νάπα"
+  },
+  "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-04-03",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Limasol Maratonu",
+   "en": "Limassol Marathon",
+   "el": "Μαραθώνιος Λεμεσού"
+  },
+  "place": {
+   "tr": "Limasol",
+   "en": "Limassol",
+   "el": "Λεμεσός"
+  },
+  "source_url": "https://www.ahotu.com/tr/takvim/kosu/kibris",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-04-04",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Yiğitler Gafgarıt Festivali",
+   "en": "Yiğitler Gafgarıt Festival",
+   "el": "Φεστιβάλ Γκαφγκαρίτ, Γιγιτλέρ"
+  },
+  "place": {
+   "tr": "Yiğitler",
+   "en": "Yiğitler",
+   "el": "Αρσός Λάρνακας"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-04-17",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Kaleburnu Arkeo Festivali",
+   "en": "Kaleburnu Arkeo Festival",
+   "el": "Αρχαιολογικό φεστιβάλ Γαληνόπορνης"
+  },
+  "place": {
+   "tr": "Kaleburnu, Karpaz",
+   "en": "Kaleburnu, Karpaz",
+   "el": "Γαληνόπορνη, Καρπασία"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "south",
+  "date": "2027-04-18",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Protaras yol koşusu",
+   "en": "Protaras road race",
+   "el": "Αγώνας δρόμου Πρωταρά"
+  },
+  "place": {
+   "tr": "Protaras",
+   "en": "Protaras",
+   "el": "Πρωταράς"
+  },
+  "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/08/MARATHON-FLYER-2026-WEB-ONLY.pdf",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-04-18",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Kalavaç Kültür ve Sanat Festivali",
+   "en": "Kalavaç Culture and Arts Festival",
+   "el": "Φεστιβάλ πολιτισμού Καλαβάτς"
+  },
+  "place": {
+   "tr": "Kalavaç",
+   "en": "Kalavaç",
+   "el": "Καλυβάκια"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-05-16",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Lurucina Panayırı",
+   "en": "Lurucina Fair",
+   "el": "Πανηγύρι Λουρουτζίνας"
+  },
+  "place": {
+   "tr": "Akıncılar",
+   "en": "Akıncılar (Louroujina)",
+   "el": "Λουρουτζίνα"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-06-19",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Gaziköy Bidda Badadez Festivali",
+   "en": "Gaziköy Bidda Badadez Festival",
+   "el": "Φεστιβάλ «Bidda Badadez», Γκαζίκιοϊ"
+  },
+  "place": {
+   "tr": "Gaziköy",
+   "en": "Gaziköy",
+   "el": "Αφάνεια"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-06-24",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "İskele Uluslararası Halk Dansları Festivali",
+   "en": "Iskele International Folk Dance Festival",
+   "el": "Διεθνές φεστιβάλ λαϊκών χορών Τρικώμου"
+  },
+  "place": {
+   "tr": "İskele",
+   "en": "Iskele (Trikomo)",
+   "el": "Τρίκωμο"
+  },
+  "source_url": "https://www.cioff.org/festival/cyprus-northern-part/3501",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-07-10",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Yenierenköy Yaza Merhaba Panayırı",
+   "en": "Yenierenköy Summer Welcome Fair",
+   "el": "Καλοκαιρινό πανηγύρι Γιαλούσας"
+  },
+  "place": {
+   "tr": "Yenierenköy",
+   "en": "Yenierenköy (Yialousa)",
+   "el": "Γιαλούσα"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-07-11",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Tatlısu Lavanta Hasadı Festivali",
+   "en": "Tatlısu Lavender Harvest Festival",
+   "el": "Φεστιβάλ συγκομιδής λεβάντας"
+  },
+  "place": {
+   "tr": "Tatlısu",
+   "en": "Tatlısu (Akanthou)",
+   "el": "Ακανθού"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-07-18",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Yeşilköy Kolokas ve Patates Panayırı",
+   "en": "Yeşilköy Kolokasi and Potato Fair",
+   "el": "Πανηγύρι κολοκασιού και πατάτας"
+  },
+  "place": {
+   "tr": "Yeşilköy, Karpaz",
+   "en": "Yeşilköy, Karpaz",
+   "el": "Άγιος Ανδρόνικος, Καρπασία"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-08-31",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Mesarya Kültür, Sanat ve Spor Festivali",
+   "en": "Mesarya Culture, Arts and Sports Festival",
+   "el": "Φεστιβάλ πολιτισμού και αθλητισμού Μεσαορίας"
+  },
+  "place": {
+   "tr": "Mesarya",
+   "en": "Mesarya",
+   "el": "Μεσαορία"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-09-02",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Tatlısu Harnup Festivali",
+   "en": "Tatlısu Carob Festival",
+   "el": "Φεστιβάλ χαρουπιού"
+  },
+  "place": {
+   "tr": "Tatlısu",
+   "en": "Tatlısu (Akanthou)",
+   "el": "Ακανθού"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-09-04",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Dilekkaya Hellim Festivali",
+   "en": "Dilekkaya Halloumi Festival",
+   "el": "Φεστιβάλ χαλλουμιού Αγίας"
+  },
+  "place": {
+   "tr": "Dilekkaya",
+   "en": "Dilekkaya",
+   "el": "Αγιά"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-10-10",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Lurucina Panayırı (sonbahar)",
+   "en": "Lurucina Fair (autumn)",
+   "el": "Πανηγύρι Λουρουτζίνας (φθινόπωρο)"
+  },
+  "place": {
+   "tr": "Akıncılar",
+   "en": "Akıncılar (Louroujina)",
+   "el": "Λουρουτζίνα"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
+ },
+ {
+  "type": "public",
+  "side": "north",
+  "date": "2027-10-11",
+  "end": null,
+  "time": null,
+  "title": {
+   "tr": "Dipkarpaz Kültür Buluşması Festivali",
+   "en": "Dipkarpaz Cultural Meeting Festival",
+   "el": "Φεστιβάλ πολιτιστικής συνάντησης Ριζοκαρπάσου"
+  },
+  "place": {
+   "tr": "Dipkarpaz",
+   "en": "Dipkarpaz (Rizokarpaso)",
+   "el": "Ριζοκάρπασο"
+  },
+  "source_url": "https://ktbb.org/en/festivals",
+  "updated_at": "2026-12-29"
  }
 ]

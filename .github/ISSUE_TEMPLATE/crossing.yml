@@ -22,3 +22,9 @@ body:
       label: Waiting time in minutes / dakika / λεπτά
       placeholder: "15"
     validations: {required: true}
+  - type: checkboxes
+    attributes:
+      label: Consent / Onay / Συγκατάθεση
+      options:
+        - label: The site may show the crossing and the minutes, without my name. / Site kapıyı ve dakikayı adım olmadan gösterebilir. / Ο ιστότοπος μπορεί να δείξει το οδόφραγμα και τα λεπτά, χωρίς το όνομά μου.
+          required: true

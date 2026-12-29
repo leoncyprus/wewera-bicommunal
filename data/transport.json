@@ -1,0 +1,805 @@
+{
+ "routes": [
+  {
+   "mode": "taxi",
+   "side": "north",
+   "from": "Ercan",
+   "to": "Nicosia",
+   "amount": [
+    2000,
+    3560
+   ],
+   "currency": "TRY",
+   "kind": "advertised",
+   "note": null,
+   "source_url": "https://www.ercantaksi.com/taksi-ucretleri.html",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "taxi",
+   "side": "north",
+   "from": "Ercan",
+   "to": "Kyrenia",
+   "amount": [
+    2800,
+    null
+   ],
+   "currency": "TRY",
+   "kind": "advertised",
+   "note": null,
+   "source_url": "https://www.ercantaksi.com/taksi-ucretleri.html",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "taxi",
+   "side": "north",
+   "from": "Ercan",
+   "to": "Famagusta",
+   "amount": [
+    3000,
+    4620
+   ],
+   "currency": "TRY",
+   "kind": "advertised",
+   "note": null,
+   "source_url": "https://www.kiprarent.com/rehber/kibris-taksi-ucretleri/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "taxi",
+   "side": "south",
+   "from": "Larnaca",
+   "to": "Nicosia",
+   "amount": [
+    50,
+    55
+   ],
+   "currency": "EUR",
+   "kind": "official",
+   "note": "day / night",
+   "source_url": "https://smartcyprus.taxi/el/price-list/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "taxi",
+   "side": "south",
+   "from": "Larnaca",
+   "to": "Limassol",
+   "amount": [
+    55,
+    65
+   ],
+   "currency": "EUR",
+   "kind": "official",
+   "note": "day / night",
+   "source_url": "https://smartcyprus.taxi/el/price-list/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "taxi",
+   "side": "south",
+   "from": "Paphos",
+   "to": "Limassol",
+   "amount": [
+    60,
+    70
+   ],
+   "currency": "EUR",
+   "kind": "official",
+   "note": "day / night",
+   "source_url": "https://rentalsincyprus.com/blog/paphos-to-limassol",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "north",
+   "operator": "KIBHAS",
+   "from": "Ercan",
+   "to": "Nicosia",
+   "amount": [
+    350,
+    350
+   ],
+   "currency": "TRY",
+   "kind": "published",
+   "note": "Another site lists higher fares. Check with KIBHAS.",
+   "source_url": "https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "north",
+   "operator": "KIBHAS",
+   "from": "Ercan",
+   "to": "Kyrenia",
+   "amount": [
+    450,
+    450
+   ],
+   "currency": "TRY",
+   "kind": "published",
+   "note": "Another site lists higher fares. Check with KIBHAS.",
+   "source_url": "https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "north",
+   "operator": "KIBHAS",
+   "from": "Ercan",
+   "to": "Famagusta",
+   "amount": [
+    450,
+    450
+   ],
+   "currency": "TRY",
+   "kind": "published",
+   "note": "Another site lists higher fares. Check with KIBHAS.",
+   "source_url": "https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "north",
+   "operator": null,
+   "from": "Kyrenia",
+   "to": "Nicosia",
+   "amount": [
+    162,
+    180
+   ],
+   "currency": "TRY",
+   "kind": "published",
+   "note": "online / on board",
+   "source_url": "https://www.kiprarent.com/rehber/kibris-toplu-tasima-uber/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "north",
+   "operator": null,
+   "from": "Famagusta",
+   "to": "Nicosia",
+   "amount": [
+    250,
+    280
+   ],
+   "currency": "TRY",
+   "kind": "published",
+   "note": "AdaKart / card",
+   "source_url": "https://www.kiprarent.com/rehber/kibris-toplu-tasima-uber/",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "south",
+   "operator": "Intercity Buses",
+   "from": "Nicosia",
+   "to": "Larnaca",
+   "amount": [
+    5,
+    5
+   ],
+   "currency": "EUR",
+   "kind": "published",
+   "note": "one way, cash to the driver",
+   "source_url": "https://buscyprus.com/guides/intercity-buses",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "south",
+   "operator": "Intercity Buses",
+   "from": "Nicosia",
+   "to": "Limassol",
+   "amount": [
+    6,
+    6
+   ],
+   "currency": "EUR",
+   "kind": "published",
+   "note": "one way, cash to the driver",
+   "source_url": "https://buscyprus.com/guides/intercity-buses",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "south",
+   "operator": "Intercity Buses",
+   "from": "Larnaca",
+   "to": "Limassol",
+   "amount": [
+    5,
+    5
+   ],
+   "currency": "EUR",
+   "kind": "published",
+   "note": "one way, cash to the driver",
+   "source_url": "https://buscyprus.com/guides/intercity-buses",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "south",
+   "operator": "Intercity Buses",
+   "from": "Limassol",
+   "to": "Paphos",
+   "amount": [
+    5,
+    5
+   ],
+   "currency": "EUR",
+   "kind": "published",
+   "note": "one way, cash to the driver",
+   "source_url": "https://buscyprus.com/guides/intercity-buses",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "mode": "bus",
+   "side": "south",
+   "operator": "Intercity Buses",
+   "from": "Nicosia",
+   "to": "Paphos",
+   "amount": [
+    8,
+    8
+   ],
+   "currency": "EUR",
+   "kind": "published",
+   "note": "one way, cash to the driver",
+   "source_url": "https://buscyprus.com/guides/intercity-buses",
+   "updated_at": "2026-12-29"
+  }
+ ],
+ "car_hire": [
+  {
+   "side": "south",
+   "average_per_day": 29,
+   "cheapest_month": "February",
+   "cheapest_per_day": 22,
+   "dearest_month": "August",
+   "dearest_per_day": 37,
+   "currency": "USD",
+   "source_url": "https://www.kayak.com/Cyprus-Car-Rentals.63.crc.html",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "side": "north",
+   "average_per_day": null,
+   "currency": null,
+   "note": "No reliable published average found. Ask for a price.",
+   "source_url": "https://wewera.com/en/ulasim/",
+   "updated_at": "2026-12-29"
+  }
+ ],
+ "taxi_companies": [
+  {
+   "id": "n952658771",
+   "kind": "tak",
+   "name": {
+    "tr": "Sun Taxi",
+    "en": "Sun Taxi",
+    "el": "Sun Taxi"
+   },
+   "lat": 35.01715,
+   "lon": 34.04878,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/952658771",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n2100504940",
+   "kind": "tak",
+   "name": {
+    "tr": "Taxi Station",
+    "en": "Taxi Station",
+    "el": "Taxi Station"
+   },
+   "lat": 34.98981,
+   "lon": 33.99987,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/2100504940",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n2147778348",
+   "kind": "tak",
+   "name": {
+    "tr": "Bellapais Taksi",
+    "en": "Bellapais Taksi",
+    "el": "Bellapais Taksi"
+   },
+   "lat": 35.3069,
+   "lon": 33.35517,
+   "region": "gir",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/2147778348",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n3092236397",
+   "kind": "tak",
+   "name": {
+    "tr": "Nissos Taxi",
+    "en": "Nissos Taxi",
+    "el": "Nissos Taxi"
+   },
+   "lat": 35.04031,
+   "lon": 32.39344,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/3092236397",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n3294281202",
+   "kind": "tak",
+   "name": {
+    "tr": "Call - Taxi Servise",
+    "en": "Call - Taxi Servise",
+    "el": "Call - Taxi Servise"
+   },
+   "lat": 34.75787,
+   "lon": 32.42198,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/3294281202",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n3503318860",
+   "kind": "tak",
+   "name": {
+    "tr": "taxi costas",
+    "en": "taxi costas",
+    "el": "taxi costas"
+   },
+   "lat": 34.9158,
+   "lon": 33.63675,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/3503318860",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n3654549552",
+   "kind": "tak",
+   "name": {
+    "tr": "Kolonaki",
+    "en": "Kolonaki",
+    "el": "Kolonaki"
+   },
+   "lat": 34.91284,
+   "lon": 33.63764,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/3654549552",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n4295522090",
+   "kind": "tak",
+   "name": {
+    "tr": "taxi Andy",
+    "en": "taxi Andy",
+    "el": "taxi Andy"
+   },
+   "lat": 34.9715,
+   "lon": 33.67165,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/4295522090",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n5104819731",
+   "kind": "tak",
+   "name": {
+    "tr": "Raşit Cafer Taksi",
+    "en": "Raşit Cafer Taksi",
+    "el": "Raşit Cafer Taksi"
+   },
+   "lat": 35.1203,
+   "lon": 33.93804,
+   "region": "mag",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/5104819731",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n5208988619",
+   "kind": "tak",
+   "name": {
+    "tr": "Family Taxi",
+    "en": "Family Taxi",
+    "el": "Family Taxi"
+   },
+   "lat": 34.93106,
+   "lon": 33.63703,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/5208988619",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n5701561203",
+   "kind": "tak",
+   "name": {
+    "tr": "Travel & Express",
+    "en": "Travel & Express",
+    "el": "Travel & Express"
+   },
+   "lat": 34.66828,
+   "lon": 33.01543,
+   "region": "lim",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/5701561203",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n5753971943",
+   "kind": "tak",
+   "name": {
+    "tr": "Atlantica taxi",
+    "en": "Atlantica taxi",
+    "el": "Atlantica taxi"
+   },
+   "lat": 34.70139,
+   "lon": 33.09881,
+   "region": "lim",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/5753971943",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n5843168985",
+   "kind": "tak",
+   "name": {
+    "tr": "Stevie`s Taxi",
+    "en": "Stevie`s Taxi",
+    "el": "Stevie`s Taxi"
+   },
+   "lat": 34.74069,
+   "lon": 32.43833,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/5843168985",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n6703873646",
+   "kind": "tak",
+   "name": {
+    "tr": "Finlandia Taxi Office Cyprus",
+    "en": "Finlandia Taxi Office Cyprus",
+    "el": "Finlandia Taxi Office Cyprus"
+   },
+   "lat": 35.16267,
+   "lon": 33.34507,
+   "region": "lef",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/6703873646",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n7051402424",
+   "kind": "tak",
+   "name": {
+    "tr": "Acropolis Vassos Taxi Cyprus",
+    "en": "Acropolis Vassos Taxi Cyprus",
+    "el": "Acropolis Vassos Taxi Cyprus"
+   },
+   "lat": 34.91808,
+   "lon": 33.63648,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/7051402424",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n8148398026",
+   "kind": "tak",
+   "name": {
+    "tr": "Valentinos taxi",
+    "en": "Valentinos taxi",
+    "el": "Valentinos taxi"
+   },
+   "lat": 34.69845,
+   "lon": 33.05724,
+   "region": "lim",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/8148398026",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n8941652574",
+   "kind": "tak",
+   "name": {
+    "tr": "Derman Cyprus Taxi",
+    "en": "Derman Cyprus Taxi",
+    "el": "Derman Cyprus Taxi"
+   },
+   "lat": 35.33825,
+   "lon": 33.52462,
+   "region": "gir",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/8941652574",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n8941661568",
+   "kind": "tak",
+   "name": {
+    "tr": "Esentepe Taxi",
+    "en": "Esentepe Taxi",
+    "el": "Esentepe Taxi"
+   },
+   "lat": 35.34011,
+   "lon": 33.58324,
+   "region": "gir",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/8941661568",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n10658564283",
+   "kind": "tak",
+   "name": {
+    "tr": "Fast & Safe Taxi Office",
+    "en": "Fast & Safe Taxi Office",
+    "el": "Fast & Safe Taxi Office"
+   },
+   "lat": 35.03002,
+   "lon": 34.03938,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/10658564283",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n10731060878",
+   "kind": "tak",
+   "name": {
+    "tr": "7777 Taxi (Protaras)",
+    "en": "7777 Taxi (Protaras)",
+    "el": "7777 Taxi (Protaras)"
+   },
+   "lat": 35.02256,
+   "lon": 34.03939,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/10731060878",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n10731079785",
+   "kind": "tak",
+   "name": {
+    "tr": "Central Taxi Office",
+    "en": "Central Taxi Office",
+    "el": "Central Taxi Office"
+   },
+   "lat": 35.02756,
+   "lon": 34.042,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/10731079785",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n10749622267",
+   "kind": "tak",
+   "name": {
+    "tr": "Aphrodite Taxi",
+    "en": "Aphrodite Taxi",
+    "el": "Aphrodite Taxi"
+   },
+   "lat": 34.77649,
+   "lon": 32.42283,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/10749622267",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n10881163663",
+   "kind": "tak",
+   "name": {
+    "tr": "Salamis Güven Taksi",
+    "en": "Salamis Güven Taksi",
+    "el": "Salamis Güven Taksi"
+   },
+   "lat": 35.20536,
+   "lon": 33.89485,
+   "region": "mag",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/10881163663",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n11028619851",
+   "kind": "tak",
+   "name": {
+    "tr": "Eden Taxi",
+    "en": "Eden Taxi",
+    "el": "Eden Taxi"
+   },
+   "lat": 34.68065,
+   "lon": 33.05239,
+   "region": "lim",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/11028619851",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n11452196169",
+   "kind": "tak",
+   "name": {
+    "tr": "Başaran Taksi",
+    "en": "Başaran Taksi",
+    "el": "Başaran Taksi"
+   },
+   "lat": 35.19955,
+   "lon": 32.99271,
+   "region": "guz",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/11452196169",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n11610747751",
+   "kind": "tak",
+   "name": {
+    "tr": "Tatlisu Taxi",
+    "en": "Tatlisu Taxi",
+    "el": "Tatlisu Taxi"
+   },
+   "lat": 35.39214,
+   "lon": 33.74327,
+   "region": "isk",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/11610747751",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "n13760830999",
+   "kind": "tak",
+   "name": {
+    "tr": "Taxi Service",
+    "en": "Taxi Service",
+    "el": "Taxi Service"
+   },
+   "lat": 35.17144,
+   "lon": 33.35841,
+   "region": "lef",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/node/13760830999",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w199520720",
+   "kind": "tak",
+   "name": {
+    "tr": "Pyla Taxi Station",
+    "en": "Pyla Taxi Station",
+    "el": "Pyla Taxi Station"
+   },
+   "lat": 34.97825,
+   "lon": 33.69071,
+   "region": "lar",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/199520720",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w206761176",
+   "kind": "tak",
+   "name": {
+    "tr": "Hastane taksi",
+    "en": "Hospital taxi",
+    "el": "Hastane taksi"
+   },
+   "lat": 35.20525,
+   "lon": 33.33053,
+   "region": "lef",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/206761176",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w631231851",
+   "kind": "tak",
+   "name": {
+    "tr": "Daphne Taxi",
+    "en": "Daphne Taxi",
+    "el": "Daphne Taxi"
+   },
+   "lat": 34.75847,
+   "lon": 32.41598,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/631231851",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w1150799923",
+   "kind": "tak",
+   "name": {
+    "tr": "Taxi Office Stall",
+    "en": "Taxi Office Stall",
+    "el": "Taxi Office Stall"
+   },
+   "lat": 35.01688,
+   "lon": 34.05022,
+   "region": "nap",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/1150799923",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w1350883449",
+   "kind": "tak",
+   "name": {
+    "tr": "Jack & Sons",
+    "en": "Jack & Sons",
+    "el": "Jack & Sons"
+   },
+   "lat": 34.76272,
+   "lon": 32.41526,
+   "region": "baf",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/1350883449",
+   "updated_at": "2026-12-29"
+  },
+  {
+   "id": "w1",
+   "kind": "tak",
+   "name": {
+    "tr": "CABCY",
+    "en": "CABCY",
+    "el": "CABCY"
+   },
+   "lat": 35.1672,
+   "lon": 33.3634,
+   "region": "lef",
+   "pet_friendly": false,
+   "step_free": false,
+   "source_url": "https://www.openstreetmap.org/way/1",
+   "updated_at": "2026-12-29"
+  }
+ ]
+}

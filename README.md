@@ -21,9 +21,11 @@ Every morning GitHub Actions runs the tests, collects the data, builds the site 
 | --- | --- |
 | `config/sources.yaml` | Sources, with the same number of places from each side |
 | `config/matching.yaml` | Which northern price sits next to which southern price |
-| `scraper/` | Collects data and builds the pages |
-| `data/` | The latest data as JSON |
-| `site/` | The website |
+| `config/transport.yaml`, `borders.yaml`, `bicommunal.yaml` | Fares, the nine crossings, Technical Committee events. Entered by hand |
+| `mcp_servers/`, `.claude/skills/` | Tools and instructions for Claude Code |
+| `scraper/` | Collects the data |
+| `data/` | The latest data as JSON. Every record has `source_url` and `updated_at` |
+| `site/` | The website and `build.py`, which makes its pages |
 
 If a source fails, yesterday's data stays and its age is recorded in `data/status.json`.
 
@@ -38,7 +40,7 @@ If a source fails, yesterday's data stays and its age is recorded in `data/statu
 ```
 pip install -r requirements.txt pytest
 python -m pytest tests
-python scraper/collect.py && python scraper/build.py
+python scraper/run.py && python site/build.py
 ```
 
 Code: MIT. Places: © OpenStreetMap contributors, ODbL. Weather: Open-Meteo, CC BY 4.0. Rates: European Central Bank.

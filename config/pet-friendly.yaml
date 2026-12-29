@@ -1,0 +1,256 @@
+# Places to stay that accept animals. South: Deputy Ministry of Tourism list of March 2026, as published by CBN. North: Booking.com pet filter.
+# Rules, size limits and fees change. Always tell the guest to ask the hotel first.
+updated_at: 2026-12-29
+hotels:
+- region: tro
+  name: Loutraki
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Agia Marina
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Byzantino
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Eliakon 1
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Eliakon 2
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Elianthousa
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Enypnion
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Maratho
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Maratho 2
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Pantheon
+  town: Kalopanayiotis
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: tro
+  name: Petit Palais
+  town: Pano Platres
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Columbia
+  town: Pissouri
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: H. H. Grandresort
+  town: Parekklisia
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Parklane
+  town: Limassol
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: NYX
+  town: Limassol
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Lordos
+  town: Limassol
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Park Beach
+  town: Germasogeia
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Tsanotel
+  town: Germasogeia
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Sylva
+  town: Agios Athanasios
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lim
+  name: Oinou Strata
+  town: Vouni
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Leonardo Larnaca
+  town: Larnaca
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Sunflower
+  town: Larnaca
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Danae's
+  town: Tochni
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Mespilo
+  town: Tochni
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Myrto
+  town: Tochni
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Garden Kamara House
+  town: Kato Drys
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Redbluedoor
+  town: Pano Lefkara
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: Takis
+  town: Kalavasos
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: lar
+  name: To spiti tis Melissas
+  town: Psematismenos
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Almyra
+  town: Paphos
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Annabelle
+  town: Paphos
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Anassa
+  town: Neo Chorio
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Aphrodite Beach
+  town: Neo Chorio
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: SoulI
+  town: Neo Chorio
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Aphrodite Family Eco
+  town: Neo Chorio
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Leonardo Cypria Bay
+  town: Geroskipou
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Leonardo Plaza Cypria Maris Beach
+  town: Geroskipou
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Leonardo Laura Beach & Splash
+  town: Chloraka
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Lasa Heights
+  town: Lasa
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Hilltop Gardens
+  town: null
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: baf
+  name: Boubouki
+  town: Mesana
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: nap
+  name: Capo Bay
+  town: Protaras
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: nap
+  name: Leonardo Crystal Cove
+  town: Paralimni
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: nap
+  name: Mon Repos
+  town: Ayia Napa
+  source_url: https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list
+- region: mag
+  name: Bella Casetta Guest House
+  town: Famagusta
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: mag
+  name: Galetta House
+  town: Famagusta
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: mag
+  name: Betul Guest House
+  town: Famagusta
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Sunside Inn Hotel
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Kyrenia Palace Boutique Hotel
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Del Mare Park
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Kyrenia City Center Prestige Suites
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Bellapais Abbey Boutique Hotel
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Luxuriant Houses Kyrenia
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Girne Kavanium Residence
+  town: Kyrenia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: gir
+  name: Sunset Guest House
+  town: Kormakitis
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: Revaklı Ev Guest House
+  town: Dipkarpaz / Rizokarpaso
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: Karpaz Arch House Hotel
+  town: Dipkarpaz / Rizokarpaso
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: La Joya
+  town: Iskele
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: Limak Cyprus Deluxe Hotel
+  town: Iskele
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: Thalassa Beach Resort
+  town: Bafra / Vokolida
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: SEASKY Studio
+  town: Boğaz
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: isk
+  name: Celebi Garden Hotel
+  town: Mehmetçik / Galateia
+  source_url: https://www.booking.com/pets/country/xy.tr.html
+- region: lef
+  name: Djumba Hotel & Cafe
+  town: Nicosia
+  source_url: https://www.booking.com/pets/country/xy.tr.html

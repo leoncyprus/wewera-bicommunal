@@ -1,0 +1,224 @@
+# The 13 Technical Committees (latest dated event we could confirm) and other bicommunal events. Entered by hand.
+# date: null means we looked and found nothing. Do not guess a date.
+updated_at: '2026-12-29'
+events:
+- type: technical_committee
+  committee:
+    tr: Yayıncılık ve Telekomünikasyon
+    en: Broadcasting and Telecommunications
+    el: Ραδιοτηλεόραση και Τηλεπικοινωνίες
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Suç ve Suça İlişkin Konular
+    en: Crime and Criminal Matters
+    el: Έγκλημα και Εγκληματικά Θέματα
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Kriz Yönetimi
+    en: Crisis Management
+    el: Διαχείριση Κρίσεων
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Geçiş Kapıları
+    en: Crossings
+    el: Σημεία Διέλευσης
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Kültürel Miras
+    en: Cultural Heritage
+    el: Πολιτιστική Κληρονομιά
+  side: both
+  date: '2026-11-27'
+  end: '2026-11-30'
+  title:
+    tr: Heritage Reimagined sergisi, Pallouriotissa eski pazarı
+    en: Heritage Reimagined exhibition, Old Market of Pallouriotissa
+    el: Έκθεση Heritage Reimagined, Παλιά Αγορά Παλλουριώτισσας
+  source_url: https://en.politis.com.cy/culture/agenda/1072402/cyprus-shared-cultural-heritage-through-the-works-of-more-than-45-artists
+- type: technical_committee
+  committee:
+    tr: Kültür
+    en: Culture
+    el: Πολιτισμός
+  side: both
+  date: '2026-01-09'
+  end: null
+  title:
+    tr: Through Ordinary Eyes fotoğraf sergisi, Lokmacı kapısı
+    en: Through Ordinary Eyes photo exhibition, Ledra Street crossing
+    el: Έκθεση φωτογραφίας Through Ordinary Eyes, οδός Λήδρας
+  source_url: https://www.tcculturecyprus.com/events/
+- type: technical_committee
+  committee:
+    tr: Ekonomik ve Ticari Konular
+    en: Economic and Commercial Matters
+    el: Οικονομικά και Εμπορικά Θέματα
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Eğitim
+    en: Education
+    el: Παιδεία
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Çevre
+    en: Environment
+    el: Περιβάλλον
+  side: both
+  date: null
+  end: null
+  title: null
+  note: No dated public event found on 29 December 2026
+  source_url: https://uncyprustalks.unmissions.org/technical-committees-0
+- type: technical_committee
+  committee:
+    tr: Toplumsal Cinsiyet Eşitliği
+    en: Gender Equality
+    el: Ισότητα των Φύλων
+  side: both
+  date: '2026-03-27'
+  end: null
+  title:
+    tr: Kıbrıs Kadınları İki Toplumlu Koalisyonu ile toplantı
+    en: Meeting with the Cyprus Women Bicommunal Coalition
+    el: Συνάντηση με το Cyprus Women Bicommunal Coalition
+  source_url: https://uncyprustalks.unmissions.org/en/news/technical-committee-gender-equality-met-cyprus-women-bicommunal-coalition
+- type: technical_committee
+  committee:
+    tr: Sağlık
+    en: Health
+    el: Υγεία
+  side: both
+  date: '2026-10-12'
+  end: null
+  title:
+    tr: Kızamık salgını tatbikatı, iki toplumdan 18 uzman
+    en: Measles outbreak exercise with 18 experts from both communities
+    el: Άσκηση για επιδημία ιλαράς με 18 ειδικούς από τις δύο κοινότητες
+  source_url: https://uncyprustalks.unmissions.org/en/amplifying-youth-voices-establishment-technical-committee-youth-cyprus
+- type: technical_committee
+  committee:
+    tr: İnsani Konular
+    en: Humanitarian Affairs
+    el: Ανθρωπιστικά Θέματα
+  side: both
+  date: '2026-11-07'
+  end: null
+  title:
+    tr: Engellilik ve katılım üzerine iki toplumlu forum
+    en: Bicommunal forum on disability and inclusion
+    el: Δικοινοτικό φόρουμ για την αναπηρία και την ένταξη
+  source_url: https://uncyprustalks.unmissions.org/en/news/technical-committee-on-youth-brings-young-people-and-experts-together-for
+- type: technical_committee
+  committee:
+    tr: Gençlik
+    en: Youth
+    el: Νεολαία
+  side: both
+  date: '2026-12-21'
+  end: null
+  title:
+    tr: Viyana'da çalışma kampı
+    en: Retreat in Vienna
+    el: Συνάντηση εργασίας στη Βιέννη
+  source_url: https://uncyprustalks.unmissions.org/en
+- type: bicommunal
+  side: both
+  date: '2026-10-02'
+  end: '2026-10-04'
+  title:
+    tr: Buffer Fringe Sahne Sanatları Festivali
+    en: Buffer Fringe Performing Arts Festival
+    el: Φεστιβάλ Buffer Fringe
+  place:
+    tr: Nicosia
+    en: Nicosia
+    el: Nicosia
+  source_url: https://www.home4cooperation.info/product/bff2026/
+- type: bicommunal
+  side: both
+  date: '2026-10-17'
+  end: null
+  title:
+    tr: Pile festivali
+    en: Pyla festival
+    el: Φεστιβάλ Πύλας
+  place:
+    tr: Pyla / Pile
+    en: Pyla / Pile
+    el: Pyla / Pile
+  source_url: https://uncyprustalks.unmissions.org/en/node/137030
+- type: bicommunal
+  side: both
+  date: '2026-12-05'
+  end: '2026-12-06'
+  title:
+    tr: M' Akous? Beni Duyan?
+    en: M' Akous? Beni Duyan?
+    el: Μ' ακούς; Beni Duyan?
+  place:
+    tr: Nicosia
+    en: Nicosia
+    el: Nicosia
+  source_url: https://www.home4cooperation.info/product/m-akous-beni-duyan/
+- type: bicommunal
+  side: both
+  date: '2026-12-10'
+  end: null
+  title:
+    tr: 'Köprü olarak dil: iki dillilik söyleşisi'
+    en: 'Language as a Bridge: a talk on bilingualism'
+    el: 'Η γλώσσα ως γέφυρα: συζήτηση για τη διγλωσσία'
+  place:
+    tr: Home for Cooperation
+    en: Home for Cooperation
+    el: Home for Cooperation
+  source_url: https://www.home4cooperation.info/product/language-as-a-bridge-an-open-discussion-on-bilingualism/
+- type: bicommunal
+  side: both
+  date: '2026-12-12'
+  end: null
+  title:
+    tr: 'Lefkoşa yürüyüşü: şehrin hikâyeleri'
+    en: 'Nicosia Walk: Stories of the City'
+    el: 'Περίπατος στη Λευκωσία: ιστορίες της πόλης'
+  place:
+    tr: Home for Cooperation
+    en: Home for Cooperation
+    el: Home for Cooperation
+  source_url: https://www.home4cooperation.info/product/nicosia-walk-stories-of-the-city/

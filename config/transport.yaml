@@ -1,0 +1,193 @@
+# Taxi, bus and car hire prices, entered by hand from the linked page.
+# kind: official = fixed by law, advertised = a company price, published = printed by an operator or guide.
+updated_at: 2026-12-29
+routes:
+- mode: taxi
+  side: north
+  from: Ercan
+  to: Nicosia
+  amount:
+  - 2000
+  - 3560
+  currency: TRY
+  kind: advertised
+  note: null
+  source_url: https://www.ercantaksi.com/taksi-ucretleri.html
+- mode: taxi
+  side: north
+  from: Ercan
+  to: Kyrenia
+  amount:
+  - 2800
+  - null
+  currency: TRY
+  kind: advertised
+  note: null
+  source_url: https://www.ercantaksi.com/taksi-ucretleri.html
+- mode: taxi
+  side: north
+  from: Ercan
+  to: Famagusta
+  amount:
+  - 3000
+  - 4620
+  currency: TRY
+  kind: advertised
+  note: null
+  source_url: https://www.kiprarent.com/rehber/kibris-taksi-ucretleri/
+- mode: taxi
+  side: south
+  from: Larnaca
+  to: Nicosia
+  amount:
+  - 50
+  - 55
+  currency: EUR
+  kind: official
+  note: day / night
+  source_url: https://smartcyprus.taxi/el/price-list/
+- mode: taxi
+  side: south
+  from: Larnaca
+  to: Limassol
+  amount:
+  - 55
+  - 65
+  currency: EUR
+  kind: official
+  note: day / night
+  source_url: https://smartcyprus.taxi/el/price-list/
+- mode: taxi
+  side: south
+  from: Paphos
+  to: Limassol
+  amount:
+  - 60
+  - 70
+  currency: EUR
+  kind: official
+  note: day / night
+  source_url: https://rentalsincyprus.com/blog/paphos-to-limassol
+- mode: bus
+  side: north
+  operator: KIBHAS
+  from: Ercan
+  to: Nicosia
+  amount:
+  - 350
+  - 350
+  currency: TRY
+  kind: published
+  note: Another site lists higher fares. Check with KIBHAS.
+  source_url: https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/
+- mode: bus
+  side: north
+  operator: KIBHAS
+  from: Ercan
+  to: Kyrenia
+  amount:
+  - 450
+  - 450
+  currency: TRY
+  kind: published
+  note: Another site lists higher fares. Check with KIBHAS.
+  source_url: https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/
+- mode: bus
+  side: north
+  operator: KIBHAS
+  from: Ercan
+  to: Famagusta
+  amount:
+  - 450
+  - 450
+  currency: TRY
+  kind: published
+  note: Another site lists higher fares. Check with KIBHAS.
+  source_url: https://kibrisarabaal.com/blog/ercan-havalimani-otobus-seferleri-kibhas-2026-guzergah-ve-durak-rehberi/
+- mode: bus
+  side: north
+  operator: null
+  from: Kyrenia
+  to: Nicosia
+  amount:
+  - 162
+  - 180
+  currency: TRY
+  kind: published
+  note: online / on board
+  source_url: https://www.kiprarent.com/rehber/kibris-toplu-tasima-uber/
+- mode: bus
+  side: north
+  operator: null
+  from: Famagusta
+  to: Nicosia
+  amount:
+  - 250
+  - 280
+  currency: TRY
+  kind: published
+  note: AdaKart / card
+  source_url: https://www.kiprarent.com/rehber/kibris-toplu-tasima-uber/
+- mode: bus
+  side: south
+  operator: Intercity Buses
+  from: Nicosia
+  to: Larnaca
+  amount:
+  - 5
+  - 5
+  currency: EUR
+  kind: published
+  note: one way, cash to the driver
+  source_url: https://buscyprus.com/guides/intercity-buses
+- mode: bus
+  side: south
+  operator: Intercity Buses
+  from: Nicosia
+  to: Limassol
+  amount:
+  - 6
+  - 6
+  currency: EUR
+  kind: published
+  note: one way, cash to the driver
+  source_url: https://buscyprus.com/guides/intercity-buses
+- mode: bus
+  side: south
+  operator: Intercity Buses
+  from: Larnaca
+  to: Limassol
+  amount:
+  - 5
+  - 5
+  currency: EUR
+  kind: published
+  note: one way, cash to the driver
+  source_url: https://buscyprus.com/guides/intercity-buses
+- mode: bus
+  side: south
+  operator: Intercity Buses
+  from: Limassol
+  to: Paphos
+  amount:
+  - 5
+  - 5
+  currency: EUR
+  kind: published
+  note: one way, cash to the driver
+  source_url: https://buscyprus.com/guides/intercity-buses
+- mode: bus
+  side: south
+  operator: Intercity Buses
+  from: Nicosia
+  to: Paphos
+  amount:
+  - 8
+  - 8
+  currency: EUR
+  kind: published
+  note: one way, cash to the driver
+  source_url: https://buscyprus.com/guides/intercity-buses
+car_hire:
+- {side: south, average_per_day: 29, cheapest_month: February, cheapest_per_day: 22, dearest_month: August, dearest_per_day: 37, currency: USD, source_url: "https://www.kayak.com/Cyprus-Car-Rentals.63.crc.html"}
+- {side: north, average_per_day: null, currency: null, note: "No reliable published average found. Ask for a price.", source_url: "https://wewera.com/en/ulasim/"}

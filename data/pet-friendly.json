@@ -1,0 +1,492 @@
+{
+ "note": "Ask the hotel about size limits and fees before you book.",
+ "regions": [
+  {
+   "region": "gir",
+   "side": "north",
+   "name": {
+    "tr": "Girne",
+    "en": "Kyrenia",
+    "el": "Κερύνεια"
+   },
+   "hotels": [
+    {
+     "name": "Sunside Inn Hotel",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Kyrenia Palace Boutique Hotel",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Del Mare Park",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Kyrenia City Center Prestige Suites",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Bellapais Abbey Boutique Hotel",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Luxuriant Houses Kyrenia",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Girne Kavanium Residence",
+     "town": "Kyrenia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Sunset Guest House",
+     "town": "Kormakitis",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "mag",
+   "side": "north",
+   "name": {
+    "tr": "Gazimağusa",
+    "en": "Famagusta",
+    "el": "Αμμόχωστος"
+   },
+   "hotels": [
+    {
+     "name": "Bella Casetta Guest House",
+     "town": "Famagusta",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Galetta House",
+     "town": "Famagusta",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Betul Guest House",
+     "town": "Famagusta",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "isk",
+   "side": "north",
+   "name": {
+    "tr": "İskele ve Karpaz",
+    "en": "Iskele and Karpaz",
+    "el": "Τρίκωμο και Καρπασία"
+   },
+   "hotels": [
+    {
+     "name": "Revaklı Ev Guest House",
+     "town": "Dipkarpaz / Rizokarpaso",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Karpaz Arch House Hotel",
+     "town": "Dipkarpaz / Rizokarpaso",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "La Joya",
+     "town": "Iskele",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Limak Cyprus Deluxe Hotel",
+     "town": "Iskele",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Thalassa Beach Resort",
+     "town": "Bafra / Vokolida",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "SEASKY Studio",
+     "town": "Boğaz",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Celebi Garden Hotel",
+     "town": "Mehmetçik / Galateia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "guz",
+   "side": "north",
+   "name": {
+    "tr": "Güzelyurt ve Lefke",
+    "en": "Morphou and Lefka",
+    "el": "Μόρφου και Λεύκα"
+   },
+   "hotels": []
+  },
+  {
+   "region": "lef",
+   "side": "both",
+   "name": {
+    "tr": "Lefkoşa",
+    "en": "Nicosia",
+    "el": "Λευκωσία"
+   },
+   "hotels": [
+    {
+     "name": "Djumba Hotel & Cafe",
+     "town": "Nicosia",
+     "source_url": "https://www.booking.com/pets/country/xy.tr.html",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "lim",
+   "side": "south",
+   "name": {
+    "tr": "Limasol",
+    "en": "Limassol",
+    "el": "Λεμεσός"
+   },
+   "hotels": [
+    {
+     "name": "Columbia",
+     "town": "Pissouri",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "H. H. Grandresort",
+     "town": "Parekklisia",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Parklane",
+     "town": "Limassol",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "NYX",
+     "town": "Limassol",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Lordos",
+     "town": "Limassol",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Park Beach",
+     "town": "Germasogeia",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Tsanotel",
+     "town": "Germasogeia",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Sylva",
+     "town": "Agios Athanasios",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Oinou Strata",
+     "town": "Vouni",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "lar",
+   "side": "south",
+   "name": {
+    "tr": "Larnaka",
+    "en": "Larnaca",
+    "el": "Λάρνακα"
+   },
+   "hotels": [
+    {
+     "name": "Leonardo Larnaca",
+     "town": "Larnaca",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Sunflower",
+     "town": "Larnaca",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Danae's",
+     "town": "Tochni",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Mespilo",
+     "town": "Tochni",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Myrto",
+     "town": "Tochni",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Garden Kamara House",
+     "town": "Kato Drys",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Redbluedoor",
+     "town": "Pano Lefkara",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Takis",
+     "town": "Kalavasos",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "To spiti tis Melissas",
+     "town": "Psematismenos",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "baf",
+   "side": "south",
+   "name": {
+    "tr": "Baf",
+    "en": "Paphos",
+    "el": "Πάφος"
+   },
+   "hotels": [
+    {
+     "name": "Almyra",
+     "town": "Paphos",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Annabelle",
+     "town": "Paphos",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Anassa",
+     "town": "Neo Chorio",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Aphrodite Beach",
+     "town": "Neo Chorio",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "SoulI",
+     "town": "Neo Chorio",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Aphrodite Family Eco",
+     "town": "Neo Chorio",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Leonardo Cypria Bay",
+     "town": "Geroskipou",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Leonardo Plaza Cypria Maris Beach",
+     "town": "Geroskipou",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Leonardo Laura Beach & Splash",
+     "town": "Chloraka",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Lasa Heights",
+     "town": "Lasa",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Hilltop Gardens",
+     "town": null,
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Boubouki",
+     "town": "Mesana",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "nap",
+   "side": "south",
+   "name": {
+    "tr": "Ayia Napa ve Protaras",
+    "en": "Ayia Napa and Protaras",
+    "el": "Αγία Νάπα και Πρωταράς"
+   },
+   "hotels": [
+    {
+     "name": "Capo Bay",
+     "town": "Protaras",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Leonardo Crystal Cove",
+     "town": "Paralimni",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Mon Repos",
+     "town": "Ayia Napa",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "region": "tro",
+   "side": "south",
+   "name": {
+    "tr": "Trodos",
+    "en": "Troodos",
+    "el": "Τρόοδος"
+   },
+   "hotels": [
+    {
+     "name": "Loutraki",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Agia Marina",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Byzantino",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Eliakon 1",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Eliakon 2",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Elianthousa",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Enypnion",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Maratho",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Maratho 2",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Pantheon",
+     "town": "Kalopanayiotis",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    },
+    {
+     "name": "Petit Palais",
+     "town": "Pano Platres",
+     "source_url": "https://www.cbn.com.cy/article/126763/cyprus-44-pet-friendly-hotels-and-tourist-accommodations-list",
+     "updated_at": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}

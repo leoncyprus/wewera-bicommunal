@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "updated_at": "2026-12-29",
  "pairs": [
   {
    "id": "airport-capital",
@@ -19,7 +19,8 @@
      3560
     ],
     "currency": "TRY",
-    "source": "https://www.ercantaksi.com/taksi-ucretleri.html"
+    "source_url": "https://www.ercantaksi.com/taksi-ucretleri.html",
+    "updated_at": "2026-12-29"
    },
    "south": {
     "amount": [
@@ -27,7 +28,8 @@
      50
     ],
     "currency": "EUR",
-    "source": "https://smartcyprus.taxi/el/price-list/"
+    "source_url": "https://smartcyprus.taxi/el/price-list/",
+    "updated_at": "2026-12-29"
    }
   },
   {
@@ -48,7 +50,8 @@
      875
     ],
     "currency": "TRY",
-    "source": "https://www.kiprarent.com/rehber/kibris-restoran-fiyatlari/"
+    "source_url": "https://www.kiprarent.com/rehber/kibris-restoran-fiyatlari/",
+    "updated_at": "2026-12-29"
    },
    "south": {
     "amount": [
@@ -56,7 +59,8 @@
      35
     ],
     "currency": "EUR",
-    "source": "https://sunsetweekly.com/eating-in-cyprus-2026-insider-tips/"
+    "source_url": "https://sunsetweekly.com/eating-in-cyprus-2026-insider-tips/",
+    "updated_at": "2026-12-29"
    }
   }
  ],

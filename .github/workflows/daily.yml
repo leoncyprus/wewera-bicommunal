@@ -1,32 +1,57 @@
-name: Daily data and site
+name: Wewera Daily Update
+
 on:
-  schedule: [{cron: "17 4 * * *"}]
+  schedule:
+    - cron: '0 5 * * *'  # Her gün 05:00 UTC
   workflow_dispatch:
-  push: {branches: [main]}
-permissions: {contents: write, pages: write, id-token: write, issues: read}
-concurrency: {group: daily, cancel-in-progress: false}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: read
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: "${{ github.ref_name }}"}   # a re-run must start from the newest data
+        with:
+          ref: ${{ github.ref_name }}   # a re-run must start from the newest data
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt pytest
-      - run: python -m pytest -q tests
-      - run: python scraper/collect.py
-        env: {GITHUB_TOKEN: "${{ github.token }}"}
-      - run: python scraper/build.py
-      - name: Save the day's data
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r mcp_servers/requirements.txt pytest
+      - name: Run scraper
+        run: python scraper/run.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Weekly summary (Mondays)
+        run: python scraper/weekly.py
+      - name: Build site
+        run: python site/build.py
+      - name: Test before saving
+        run: python -m pytest -q tests
+      - name: Commit changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data site
-          git diff --cached --quiet || (git commit -m "Daily data" && git push)
+          git config user.name "wewera-bot"
+          git config user.email "bot@wewera.com"
+          git add data/ site/
+          git diff --cached --quiet || { git commit -m "chore: daily update $(date +%Y-%m-%d)" && git push; }
+      - run: rm -rf site/build.py site/__pycache__   # source file, not part of the website
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
-        with: {path: site}
+        with:
+          path: site
       - id: pages
         uses: actions/deploy-pages@v4

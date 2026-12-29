@@ -1,0 +1,10 @@
+gir: {side: north, name: {tr: Girne, en: Kyrenia, el: Κερύνεια}}
+mag: {side: north, name: {tr: Gazimağusa, en: Famagusta, el: Αμμόχωστος}}
+isk: {side: north, name: {tr: İskele ve Karpaz, en: Iskele and Karpaz, el: Τρίκωμο και Καρπασία}}
+guz: {side: north, name: {tr: Güzelyurt ve Lefke, en: Morphou and Lefka, el: Μόρφου και Λεύκα}}
+lef: {side: both, name: {tr: Lefkoşa, en: Nicosia, el: Λευκωσία}}
+lim: {side: south, name: {tr: Limasol, en: Limassol, el: Λεμεσός}}
+lar: {side: south, name: {tr: Larnaka, en: Larnaca, el: Λάρνακα}}
+baf: {side: south, name: {tr: Baf, en: Paphos, el: Πάφος}}
+nap: {side: south, name: {tr: Ayia Napa ve Protaras, en: Ayia Napa and Protaras, el: Αγία Νάπα και Πρωταράς}}
+tro: {side: south, name: {tr: Trodos, en: Troodos, el: Τρόοδος}}
